@@ -1,0 +1,692 @@
+id,brand_id,modelo,ano,tipo,preco_brl,motor,potencia,torque,cambio,combustivel,consumo,aceleracao,velocidade_maxima,lugares,porta_malas,fonte_preco,data_atualizacao,confianca,url_oficial,url_concessionaria,status_verificacao,0km
+etios,toyota,Etios,2022,Sedan,91915.0,1.5L 4 cilindros,99 cv,"14,5 kgfm",Manual 5 marchas,Flex,"11,5 km/l (cidade)",11.8s,167 km/h,5,471 litros,,,,,,verificar,True
+yaris,toyota,Yaris,2024,Hatchback,103441.0,1.5L 4 cilindros,87 cv,"14,4 kgfm",CVT,Flex,"12,8 km/l (cidade)",11.8s,166 km/h,5,286 litros,,,,,,verificar,True
+yaris-sedan,toyota,Yaris Sedan,2024,Sedan,95450.0,1.5L 4 cilindros,86 cv,"14,4 kgfm",CVT,Flex,"12,5 km/l (cidade)",11.8s,164 km/h,5,473 litros,,,,,,verificar,True
+corolla,toyota,Corolla,2024,Sedan,152241.0,2.0L 4 cilindros,145 cv,"21,4 kgfm",CVT,Flex,"11,3 km/l (cidade)",9.4s,208 km/h,5,470 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.toyota.com.br/modelos/corolla/,https://www.google.com/search?q=Toyota+Corolla+concessionaria+oficial+Brasil,verificar,True
+corolla-altis,toyota,Corolla Altis,2024,Sedan,198552.0,2.0L 4 cilindros,145 cv,"21,4 kgfm",CVT,Flex,"11,8 km/l",10.5s,203 km/h,5,480 litros,,,,,,verificar,True
+corolla-gr-sport,toyota,Corolla GR-Sport,2024,Sedan,178440.0,2.0L 4 cilindros,174 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.2s,195 km/h,5,500 litros,,,,,,verificar,True
+corolla-cross,toyota,Corolla Cross,2024,SUV,174789.0,2.0L 4 cilindros,138 cv,"21,4 kgfm",CVT,Flex,"10,8 km/l (cidade)",8.9s,195 km/h,5,440 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.toyota.com.br/modelos/corolla-cross/,https://www.google.com/search?q=Toyota+Corolla+Cross+concessionaria+oficial+Brasil,verificar,True
+corolla-cross-hybrid,toyota,Corolla Cross Hybrid,2024,SUV Híbrido,186052.0,1.8L Híbrido,176 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"17,2 km/l (cidade)",9.4s,198 km/h,5,438 litros,,,,,,verificar,True
+camry,toyota,Camry,2024,Sedan,139021.0,2.0L 4 cilindros,120 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",9.8s,189 km/h,5,500 litros,,,,,,verificar,True
+camry-hybrid,toyota,Camry Hybrid,2024,Sedan Híbrido,122015.0,2.0L Híbrido,100 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",11.0s,197 km/h,5,450 litros,,,,,,verificar,True
+avalon,toyota,Avalon,2024,Sedan,140662.0,2.0L 4 cilindros,100 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.0s,197 km/h,5,500 litros,,,,,,verificar,True
+prius,toyota,Prius,2024,Híbrido,160000.0,1.5L Híbrido,122 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",10s,175 km/h,5,400 litros,,,,,,verificar,True
+prius-prime,toyota,Prius Prime,2024,Híbrido Plug-in,185000.0,1.5L Híbrido,122 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",10s,175 km/h,5,400 litros,,,,,,verificar,True
+mirai,toyota,Mirai,2024,Sedan Hidrogênio,141059.0,Motor de Célula de Combustível de Hidrogênio,110 cv,30 kgfm,Automática 1 marcha,Hidrogênio,"0,89 kg/100km",10.0s,180 km/h,5,450 litros,,,,,,verificar,True
+ch-r,toyota,C-HR,2024,SUV,177240.0,1.5L Turbo,132 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.7s,191 km/h,5,420 litros,,,,,,verificar,True
+rav4,toyota,RAV4,2024,SUV,198435.0,1.5L Turbo,166 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,197 km/h,5,420 litros,,,,,,verificar,True
+rav4-hybrid,toyota,RAV4 Hybrid,2024,SUV Híbrido,238587.0,2.0L Híbrido,156 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",9.7s,209 km/h,5,450 litros,,,,,,verificar,True
+rav4-prime,toyota,RAV4 Prime,2024,SUV Híbrido Plug-in,213738.0,2.0L Híbrido,179 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",8.8s,205 km/h,5,450 litros,,,,,,verificar,True
+venza,toyota,Venza,2024,SUV,441441.0,2.5L Híbrido,448 cv,22 kgfm,CVT,Híbrido (Gasolina),"15,5 km/l",4.5s,257 km/h,5,500 litros,,,,,,verificar,True
+highlander,toyota,Highlander,2024,SUV,181275.0,2.0L Turbo,176 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",8.6s,192 km/h,5,500 litros,,,,,,verificar,True
+highlander-hybrid,toyota,Highlander Hybrid,2024,SUV Híbrido,186301.0,2.0L Híbrido,165 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",10.4s,191 km/h,5,450 litros,,,,,,verificar,True
+4runner,toyota,4Runner,2024,SUV,238478.0,4.0L V6,157 cv,38 kgfm,Automática 5 marchas,Gasolina,"7,5 km/l",10.3s,195 km/h,5,545 litros,,,,,,verificar,True
+landcruiser,toyota,Land Cruiser,2024,SUV,200038.0,3.0L V6 Turbo,155 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.2s,203 km/h,5,550 litros,,,,,,verificar,True
+landcruiser-prado,toyota,Land Cruiser Prado,2024,SUV,166193.0,3.0L V6 Turbo,152 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.9s,199 km/h,5,550 litros,,,,,,verificar,True
+sequoia,toyota,Sequoia,2024,SUV,218585.0,3.0L V6 Turbo,140 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.9s,190 km/h,5,550 litros,,,,,,verificar,True
+sw4,toyota,SW4,2024,SUV,349419.0,3.0L V6 Turbo,225 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.2s,193 km/h,5,550 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.toyota.com.br/modelos/sw4/,https://www.google.com/search?q=Toyota+SW4+concessionaria+oficial+Brasil,verificar,True
+hilux,toyota,Hilux,2024,Pickup,307407.0,2.8L Turbo Diesel,221 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.7s,182 km/h,5,1.000 litros (caçamba),Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.toyota.com.br/modelos/hilux/,https://www.google.com/search?q=Toyota+Hilux+concessionaria+oficial+Brasil,verificar,True
+hilux-srv,toyota,Hilux SRV,2024,Pickup,327420.0,2.8L Turbo Diesel,212 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.6s,193 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+hilux-gr-sport,toyota,Hilux GR-Sport,2024,Pickup,257680.0,2.8L Turbo Diesel,208 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.2s,183 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+tacoma,toyota,Tacoma,2024,Pickup,318672.0,2.8L Turbo Diesel,226 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.1s,193 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+tundra,toyota,Tundra,2024,Pickup,314201.0,2.8L Turbo Diesel,225 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.5s,192 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+sienna,toyota,Sienna,2024,Minivan,280000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+gr86,toyota,GR86,2024,Esportivo,488537.0,2.0L Turbo,362 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.4s,250 km/h,4,350 litros,,,,,,verificar,True
+supra,toyota,Supra,2024,Esportivo,383072.0,3.0L Turbo 6 cilindros,476 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.8s,287 km/h,4,380 litros,,,,,,verificar,True
+gr-yaris,toyota,GR Yaris,2024,Esportivo,489840.0,2.0L Turbo,466 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.9s,250 km/h,4,350 litros,,,,,,verificar,True
+gr-corolla,toyota,GR Corolla,2024,Esportivo,368664.0,2.0L Turbo,397 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.4s,273 km/h,4,350 litros,,,,,,verificar,True
+bz4x,toyota,bZ4X,2024,SUV Elétrico,467926.0,Motor Elétrico,386 cv,34 kgfm,Automática,Elétrico,"6,1 km/kWh",4.8s,269 km/h,5,452 litros,,,,,,verificar,True
+bz3,toyota,bZ3,2024,Sedan Elétrico,458868.0,Motor Elétrico,423 cv,31 kgfm,Automática,Elétrico,"6,8 km/kWh",4.5s,272 km/h,5,400 litros,,,,,,verificar,True
+fit,honda,Fit,2024,Hatchback,92327.0,1.5L 4 cilindros,94 cv,"15,2 kgfm",CVT,Flex,"13,2 km/l (cidade)",10.5s,176 km/h,5,363 litros,,,,,,verificar,True
+fit-twist,honda,Fit Twist,2024,Hatchback,98007.0,1.5L 4 cilindros,95 cv,"15,2 kgfm",CVT,Flex,"12,8 km/l (cidade)",10.8s,164 km/h,5,363 litros,,,,,,verificar,True
+city,honda,City,2024,Sedan,156638.0,1.5L 4 cilindros,120 cv,"15,8 kgfm",CVT,Flex,"12,5 km/l (cidade)",11.5s,195 km/h,5,519 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.honda.com.br/automoveis/city-sedan,https://www.google.com/search?q=Honda+City+concessionaria+oficial+Brasil,verificar,True
+city-hatchback,honda,City Hatchback,2024,Hatchback,139378.0,1.5L 4 cilindros,118 cv,"15,8 kgfm",CVT,Flex,"12,8 km/l (cidade)",9.9s,188 km/h,5,304 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.honda.com.br/automoveis/city-hatchback,https://www.google.com/search?q=Honda+City+Hatchback+concessionaria+oficial+Brasil,verificar,True
+civic,honda,Civic,2024,Sedan,196968.0,2.0L 4 cilindros,157 cv,"19,4 kgfm",CVT,Flex,"11,5 km/l (cidade)",9.4s,199 km/h,5,428 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.honda.com.br/automoveis/new-civic-hybrid,https://www.google.com/search?q=Honda+Civic+concessionaria+oficial+Brasil,verificar,True
+civic-si,honda,Civic Si,2024,Esportivo,442558.0,1.5L Turbo VTEC,435 cv,"26,5 kgfm",Manual 6 marchas,Gasolina,"9,2 km/l",4.3s,252 km/h,5,415 litros,,,,,,verificar,True
+civic-type-r,honda,Civic Type R,2024,Esportivo,457387.0,2.0L Turbo VTEC,400 cv,"42,3 kgfm",Manual 6 marchas,Gasolina,"8,2 km/l",5.4s,276 km/h,5,420 litros,,,,,,verificar,True
+civic-hybrid,honda,Civic Hybrid,2024,Sedan Híbrido,197521.0,1.5L Híbrido,158 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",9.5s,202 km/h,5,400 litros,,,,,,verificar,True
+accord,honda,Accord,2024,Sedan,126832.0,2.0L 4 cilindros,117 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",11.4s,189 km/h,5,500 litros,,,,,,verificar,True
+accord-hybrid,honda,Accord Hybrid,2024,Sedan Híbrido,139393.0,1.5L Híbrido,138 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",10.3s,196 km/h,5,400 litros,,,,,,verificar,True
+insight,honda,Insight,2024,Híbrido,155000.0,1.5L Híbrido,122 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",10s,175 km/h,5,400 litros,,,,,,verificar,True
+clarity,honda,Clarity,2024,Híbrido Plug-in,210000.0,2.0L Híbrido,180 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",8s,190 km/h,5,450 litros,,,,,,verificar,True
+hr-v,honda,HR-V,2024,SUV,219327.0,1.5L Turbo,156 cv,"24,5 kgfm",CVT,Gasolina,"11,8 km/l (cidade)",9.5s,195 km/h,5,335 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.honda.com.br/automoveis/hr-v,https://www.google.com/search?q=Honda+HR-V+concessionaria+oficial+Brasil,verificar,True
+hr-v-hybrid,honda,HR-V Hybrid,2024,SUV Híbrido,235399.0,1.5L Híbrido,168 cv,"25,8 kgfm",CVT,Híbrido (Gasolina),"15,2 km/l (cidade)",10.1s,203 km/h,5,319 litros,,,,,,verificar,True
+wr-v,honda,WR-V,2024,SUV,237805.0,1.5L 4 cilindros,155 cv,"15,8 kgfm",CVT,Flex,"11,9 km/l (cidade)",9.4s,199 km/h,5,363 litros,,,,,,verificar,True
+cr-v,honda,CR-V,2024,SUV,173897.0,1.5L Turbo,146 cv,"24,5 kgfm",CVT,Gasolina,"10,5 km/l (cidade)",9.2s,194 km/h,5,589 litros,,,,,,verificar,True
+cr-v-hybrid,honda,CR-V Hybrid,2024,SUV Híbrido,213864.0,2.0L Híbrido,161 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",9.3s,198 km/h,5,450 litros,,,,,,verificar,True
+zr-v,honda,ZR-V,2024,SUV,357528.0,1.5L Turbo,476 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",5.1s,267 km/h,5,420 litros,,,,,,verificar,True
+passport,honda,Passport,2024,SUV,204319.0,3.5L V6,161 cv,36 kgfm,Automática 9 marchas,Gasolina,"8,5 km/l",8.9s,198 km/h,5,591 litros,,,,,,verificar,True
+pilot,honda,Pilot,2024,SUV,186106.0,3.5L V6,150 cv,"36,5 kgfm",Automática 10 marchas,Gasolina,"8,2 km/l",9.0s,207 km/h,8,783 litros,,,,,,verificar,True
+ridgeline,honda,Ridgeline,2024,Pickup,312793.0,2.8L Turbo Diesel,189 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.0s,199 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+odyssey,honda,Odyssey,2024,Minivan,250000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+prologue,honda,Prologue,2024,SUV Elétrico,222058.0,Motor Elétrico,178 cv,44 kgfm,Automática,Elétrico,"6,0 km/kWh",9.7s,202 km/h,5,793 litros,,,,,,verificar,True
+e,honda,e,2024,Hatchback Elétrico,104821.0,Motor Elétrico,120 cv,32 kgfm,Automática,Elétrico,"6,4 km/kWh",10.1s,186 km/h,5,171 litros,,,,,,verificar,True
+sentra,nissan,Sentra,2024,Sedan,151765.0,1.6L 4 cilindros,159 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",9.6s,190 km/h,5,480 litros,,,,,,verificar,True
+altima,nissan,Altima,2024,Sedan,143523.0,2.0L 4 cilindros,115 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",11.2s,193 km/h,5,500 litros,,,,,,verificar,True
+maxima,nissan,Maxima,2024,Sedan,155443.0,2.0L 4 cilindros,129 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.2s,182 km/h,5,500 litros,,,,,,verificar,True
+versa,nissan,Versa,2024,Sedan,158827.0,1.6L 4 cilindros,107 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.7s,180 km/h,5,480 litros,,,,,,verificar,True
+kicks,nissan,Kicks,2024,SUV,154953.0,1.3L Turbo,172 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.2s,195 km/h,5,400 litros,,,,,,verificar,True
+rogue,nissan,Rogue,2024,SUV,151525.0,1.5L Turbo,171 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.0s,190 km/h,5,420 litros,,,,,,verificar,True
+murano,nissan,Murano,2024,SUV,186881.0,3.5L V6,154 cv,"32,5 kgfm",CVT,Gasolina,"8,8 km/l",9.4s,206 km/h,5,906 litros,,,,,,verificar,True
+pathfinder,nissan,Pathfinder,2024,SUV,172498.0,3.5L V6,162 cv,"35,8 kgfm",Automática 9 marchas,Gasolina,"8,5 km/l",10.1s,196 km/h,8,453 litros,,,,,,verificar,True
+armada,nissan,Armada,2024,SUV,165073.0,3.0L V6 Turbo,160 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.8s,195 km/h,5,550 litros,,,,,,verificar,True
+frontier,nissan,Frontier,2024,Pickup,335435.0,2.8L Turbo Diesel,192 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.3s,199 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+titan,nissan,Titan,2024,Pickup,345409.0,2.8L Turbo Diesel,196 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.5s,186 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+gtr,nissan,GT-R,2024,Esportivo,383090.0,3.8L V6 Twin Turbo (VR38DETT),461 cv,65 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",4.0s,257 km/h,2,315 litros,,,,,,verificar,True
+z,nissan,Z,2024,Esportivo,406838.0,3.0L Turbo 6 cilindros,357 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",5.4s,264 km/h,4,380 litros,,,,,,verificar,True
+leaf,nissan,Leaf,2024,Hatchback Elétrico,119779.0,Motor Elétrico,132 cv,32 kgfm,Automática,Elétrico,"7,2 km/kWh",11.5s,188 km/h,5,420 litros,,,,,,verificar,True
+ariya,nissan,Ariya,2024,SUV Elétrico,178013.0,Motor Elétrico,133 cv,30 kgfm,Automática,Elétrico,"6,2 km/kWh",8.8s,205 km/h,5,415 litros,,,,,,verificar,True
+mazda2,mazda,Mazda2,2024,Hatchback,462500.0,1.0L Turbo,430 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",4.9s,278 km/h,5,300 litros,,,,,,verificar,True
+mazda3,mazda,Mazda3,2024,Sedan,495653.0,1.6L 4 cilindros,469 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",4.9s,287 km/h,5,480 litros,,,,,,verificar,True
+mazda6,mazda,Mazda6,2024,Sedan,444436.0,2.0L 4 cilindros,363 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",4.0s,257 km/h,5,500 litros,,,,,,verificar,True
+cx-3,mazda,CX-3,2024,SUV,196236.0,1.5L Turbo,134 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.1s,202 km/h,5,420 litros,,,,,,verificar,True
+cx-30,mazda,CX-30,2024,SUV,170945.0,1.5L Turbo,142 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,196 km/h,5,420 litros,,,,,,verificar,True
+cx-5,mazda,CX-5,2024,SUV,189925.0,1.5L Turbo,169 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.8s,209 km/h,5,420 litros,,,,,,verificar,True
+cx-50,mazda,CX-50,2024,SUV,206760.0,2.5L Turbo,154 cv,42 kgfm,Automática 6 marchas,Gasolina,"9,8 km/l",9.9s,197 km/h,5,841 litros,,,,,,verificar,True
+cx-9,mazda,CX-9,2024,SUV,160799.0,2.5L Turbo,151 cv,42 kgfm,Automática 6 marchas,Gasolina,"9,2 km/l",9.1s,193 km/h,7,517 litros,,,,,,verificar,True
+cx-90,mazda,CX-90,2024,SUV,217079.0,3.3L Turbo 6 cilindros,151 cv,51 kgfm,Automática 8 marchas,Gasolina,"8,8 km/l",9.4s,195 km/h,8,621 litros,,,,,,verificar,True
+mx-5,mazda,MX-5 Miata,2024,Esportivo,495153.0,2.0L Turbo,385 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.1s,268 km/h,4,350 litros,,,,,,verificar,True
+mx-30,mazda,MX-30,2024,SUV Elétrico,184440.0,Motor Elétrico,165 cv,27 kgfm,Automática,Elétrico,"6,2 km/kWh",10.0s,191 km/h,5,366 litros,,,,,,verificar,True
+impreza,subaru,Impreza,2024,Sedan,491742.0,1.6L 4 cilindros,468 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",4.2s,259 km/h,5,480 litros,,,,,,verificar,True
+legacy,subaru,Legacy,2024,Sedan,115346.0,2.0L 4 cilindros,126 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.0s,196 km/h,5,500 litros,,,,,,verificar,True
+crosstrek,subaru,Crosstrek,2024,SUV,219262.0,1.5L Turbo,173 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,201 km/h,5,420 litros,,,,,,verificar,True
+forester,subaru,Forester,2024,SUV,143808.0,1.5L Turbo,145 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,193 km/h,5,420 litros,,,,,,verificar,True
+outback,subaru,Outback,2024,SUV,229611.0,1.5L Turbo,139 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.8s,206 km/h,5,420 litros,,,,,,verificar,True
+ascent,subaru,Ascent,2024,SUV,181908.0,2.4L Turbo Boxer,150 cv,"37,5 kgfm",CVT,Gasolina,"9,2 km/l",8.6s,194 km/h,8,520 litros,,,,,,verificar,True
+wrx,subaru,WRX,2024,Esportivo,485143.0,2.0L Turbo,425 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.6s,256 km/h,4,350 litros,,,,,,verificar,True
+wrx-sti,subaru,WRX STI,2024,Esportivo,415248.0,2.0L Turbo,468 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",5.5s,272 km/h,4,350 litros,,,,,,verificar,True
+brz,subaru,BRZ,2024,Esportivo,399058.0,2.0L Turbo,437 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.6s,250 km/h,4,350 litros,,,,,,verificar,True
+solterra,subaru,Solterra,2024,SUV Elétrico,192620.0,Motor Elétrico,164 cv,34 kgfm,Automática,Elétrico,"6,1 km/kWh",9.4s,197 km/h,5,441 litros,,,,,,verificar,True
+mirage,mitsubishi,Mirage,2024,Hatchback,152916.0,1.0L Turbo,120 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.9s,185 km/h,5,300 litros,,,,,,verificar,True
+lancer,mitsubishi,Lancer,2024,Sedan,117759.0,1.6L 4 cilindros,132 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.5s,183 km/h,5,480 litros,,,,,,verificar,True
+galant,mitsubishi,Galant,2024,Sedan,102348.0,2.0L 4 cilindros,102 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.5s,193 km/h,5,500 litros,,,,,,verificar,True
+asx,mitsubishi,ASX,2024,SUV,198763.0,1.5L Turbo,150 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.2s,204 km/h,5,420 litros,,,,,,verificar,True
+eclipse-cross,mitsubishi,Eclipse Cross,2024,SUV,193124.0,1.5L Turbo,137 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,198 km/h,5,420 litros,,,,,,verificar,True
+outlander,mitsubishi,Outlander,2024,SUV,163725.0,1.5L Turbo,169 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,206 km/h,5,420 litros,,,,,,verificar,True
+outlander-phev,mitsubishi,Outlander PHEV,2024,SUV Híbrido,185932.0,2.0L Híbrido,143 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",8.9s,206 km/h,5,450 litros,,,,,,verificar,True
+pajero,mitsubishi,Pajero,2024,SUV,269378.0,3.8L V6 MIVEC,203 cv,33 kgfm,Automática 5 marchas,Gasolina,"8,2 km/l",10.2s,180 km/h,7,1.789 litros,,,,,,verificar,True
+l200,mitsubishi,L200,2024,Pickup,284832.0,2.8L Turbo Diesel,226 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.9s,181 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+l200-triton,mitsubishi,L200 Triton,2024,Pickup,255625.0,2.8L Turbo Diesel,185 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.1s,182 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+is,lexus,IS,2024,Sedan,316179.0,2.0L Turbo,216 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",5.9s,239 km/h,5,520 litros,,,,,,verificar,True
+es,lexus,ES,2024,Sedan,396589.0,2.0L Turbo,265 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",5.6s,243 km/h,5,520 litros,,,,,,verificar,True
+gs,lexus,GS,2024,Sedan,310065.0,2.0L Turbo,287 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.4s,259 km/h,5,520 litros,,,,,,verificar,True
+ls,lexus,LS,2024,Sedan,383378.0,3.5L V6 Híbrido,231 cv,37 kgfm,CVT,Híbrido (Gasolina),"14,2 km/l",5.5s,245 km/h,5,520 litros,,,,,,verificar,True
+ux,lexus,UX,2024,SUV,454666.0,2.0L 4 cilindros Híbrido,293 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"18,2 km/l",7.1s,255 km/h,5,217 litros,,,,,,verificar,True
+nx,lexus,NX,2024,SUV,594761.0,2.5L 4 cilindros Híbrido,220 cv,22 kgfm,CVT,Híbrido (Gasolina),"16,8 km/l",6.9s,251 km/h,5,520 litros,,,,,,verificar,True
+rx,lexus,RX,2024,SUV,496457.0,3.0L V6 Turbo,288 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.3s,234 km/h,5,550 litros,,,,,,verificar,True
+gx,lexus,GX,2024,SUV,462010.0,3.0L V6 Turbo,281 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",7.1s,258 km/h,5,550 litros,,,,,,verificar,True
+lx,lexus,LX,2024,SUV,434457.0,3.0L V6 Turbo,270 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",7.1s,230 km/h,5,550 litros,,,,,,verificar,True
+rc,lexus,RC,2024,Esportivo,362323.0,3.0L Turbo 6 cilindros,213 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",6.4s,257 km/h,4,380 litros,,,,,,verificar,True
+lc,lexus,LC,2024,Esportivo,426595.0,3.0L Turbo 6 cilindros,251 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",6.9s,258 km/h,4,380 litros,,,,,,verificar,True
+alto,suzuki,Alto,2024,Hatchback,137699.0,1.0L 3 cilindros,117 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",9.8s,183 km/h,5,285 litros,,,,,,verificar,True
+celerio,suzuki,Celerio,2024,Hatchback,115407.0,1.0L 3 cilindros,134 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.4s,184 km/h,5,285 litros,,,,,,verificar,True
+swift,suzuki,Swift,2024,Hatchback,148522.0,1.0L Turbo,134 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.8s,196 km/h,5,300 litros,,,,,,verificar,True
+baleno,suzuki,Baleno,2024,Hatchback,112012.0,1.0L Turbo,127 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",9.8s,198 km/h,5,300 litros,,,,,,verificar,True
+dzire,suzuki,Dzire,2024,Sedan,421935.0,1.6L 4 cilindros,390 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",5.2s,255 km/h,5,480 litros,,,,,,verificar,True
+ciaz,suzuki,Ciaz,2024,Sedan,477614.0,1.6L 4 cilindros,420 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",5.2s,259 km/h,5,480 litros,,,,,,verificar,True
+s-cross,suzuki,S-Cross,2024,SUV,153526.0,1.3L Turbo,132 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.5s,208 km/h,5,400 litros,,,,,,verificar,True
+vitara,suzuki,Vitara,2024,SUV,166787.0,1.3L Turbo,135 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.8s,197 km/h,5,400 litros,,,,,,verificar,True
+grand-vitara,suzuki,Grand Vitara,2024,SUV,167562.0,1.5L Turbo,164 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.1s,192 km/h,5,420 litros,,,,,,verificar,True
+jimny,suzuki,Jimny,2024,SUV,204510.0,1.5L Turbo,144 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,191 km/h,5,420 litros,,,,,,verificar,True
+serie1,bmw,Série 1,2024,Hatchback,329458.0,1.5L Turbo 3 cilindros,219 cv,"22,4 kgfm",Automática 7 marchas,Gasolina,"13,5 km/l",5.7s,242 km/h,5,380 litros,,,,,,verificar,True
+serie2,bmw,Série 2,2024,Cupê,436285.0,2.0L Turbo,213 cv,"35,7 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",7.2s,242 km/h,4,390 litros,,,,,,verificar,True
+serie3,bmw,Série 3,2024,Sedan,369224.0,2.0L Turbo,233 cv,"40,8 kgfm",Automática 8 marchas,Gasolina,"11,2 km/l",7.4s,247 km/h,5,480 litros,,,,,,verificar,True
+serie4,bmw,Série 4,2024,Cupê,368451.0,2.0L Turbo,263 cv,"40,8 kgfm",Automática 8 marchas,Gasolina,"10,2 km/l",6.8s,241 km/h,4,440 litros,,,,,,verificar,True
+serie5,bmw,Série 5,2024,Sedan,320068.0,2.0L Turbo,206 cv,"35,7 kgfm",Automática 8 marchas,Gasolina,"10,8 km/l",6.3s,233 km/h,5,530 litros,,,,,,verificar,True
+serie6,bmw,Série 6 GT,2024,Sedan,331939.0,3.0L Turbo,283 cv,"45,9 kgfm",Automática 8 marchas,Gasolina,"9,5 km/l",6.3s,239 km/h,5,610 litros,,,,,,verificar,True
+serie7,bmw,Série 7,2024,Sedan,417418.0,3.0L Turbo 6 cilindros,296 cv,52 kgfm,Automática 8 marchas,Gasolina,"9,2 km/l",6.6s,235 km/h,5,515 litros,,,,,,verificar,True
+serie8,bmw,Série 8,2024,Cupê,377191.0,3.0L Turbo 6 cilindros,278 cv,51 kgfm,Automática 8 marchas,Gasolina,"8,9 km/l",6.8s,238 km/h,4,420 litros,,,,,,verificar,True
+x1,bmw,X1,2024,SUV,515623.0,2.0L Turbo,270 cv,"28,5 kgfm",Automática 7 marchas,Gasolina,"11,5 km/l",7.1s,249 km/h,5,505 litros,,,,,,verificar,True
+x2,bmw,X2,2024,SUV,571593.0,2.0L Turbo,218 cv,"28,5 kgfm",Automática 7 marchas,Gasolina,"10,8 km/l",6.2s,237 km/h,5,470 litros,,,,,,verificar,True
+x3,bmw,X3,2024,SUV,422106.0,2.0L Turbo,262 cv,"35,7 kgfm",Automática 8 marchas,Gasolina,"10,2 km/l",5.7s,243 km/h,5,550 litros,,,,,,verificar,True
+x4,bmw,X4,2024,SUV,497379.0,2.0L Turbo,207 cv,"35,7 kgfm",Automática 8 marchas,Gasolina,"9,8 km/l",6.5s,235 km/h,5,525 litros,,,,,,verificar,True
+x5,bmw,X5,2024,SUV,469105.0,3.0L Turbo 6 cilindros,258 cv,"45,9 kgfm",Automática 8 marchas,Gasolina,"9,2 km/l",7.0s,239 km/h,5,650 litros,,,,,,verificar,True
+x6,bmw,X6,2024,SUV,521503.0,3.0L Turbo 6 cilindros,275 cv,"45,9 kgfm",Automática 8 marchas,Gasolina,"8,5 km/l",7.0s,233 km/h,5,580 litros,,,,,,verificar,True
+x7,bmw,X7,2024,SUV,482377.0,3.0L Turbo 6 cilindros,204 cv,52 kgfm,Automática 8 marchas,Gasolina,"8,8 km/l",6.0s,257 km/h,7,750 litros,,,,,,verificar,True
+z4,bmw,Z4,2024,Esportivo,415303.0,2.0L Turbo,278 cv,"32,6 kgfm",Automática 8 marchas,Gasolina,"10,2 km/l",6.3s,242 km/h,2,281 litros,,,,,,verificar,True
+m3,bmw,M3,2024,Esportivo,341928.0,3.0L Turbo 6 cilindros,214 cv,"66,3 kgfm",Automática 8 marchas,Gasolina,"7,5 km/l",6.9s,247 km/h,5,480 litros,,,,,,verificar,True
+m5,bmw,M5,2024,Esportivo,396907.0,4.4L V8 Twin Turbo,226 cv,"76,5 kgfm",Automática 8 marchas,Gasolina,"6,8 km/l",7.1s,257 km/h,5,530 litros,,,,,,verificar,True
+i3,bmw,i3,2024,Hatchback Elétrico,377392.0,Motor Elétrico,284 cv,"25,5 kgfm",Automática,Elétrico,"6,4 km/kWh",7.1s,257 km/h,4,260 litros,,,,,,verificar,True
+i4,bmw,i4,2024,Sedan Elétrico,334039.0,Motor Elétrico,275 cv,"43,8 kgfm",Automática,Elétrico,"5,8 km/kWh",6.8s,249 km/h,5,470 litros,,,,,,verificar,True
+ix,bmw,iX,2024,SUV Elétrico,450877.0,Motor Elétrico Dual,288 cv,"77,4 kgfm",Automática,Elétrico,"5,2 km/kWh",6.1s,236 km/h,5,500 litros,,,,,,verificar,True
+ix3,bmw,iX3,2024,SUV Elétrico,597198.0,Motor Elétrico,284 cv,"40,8 kgfm",Automática,Elétrico,"5,6 km/kWh",6.0s,250 km/h,5,510 litros,,,,,,verificar,True
+classe-a,mercedes,Classe A,2024,Hatchback,317627.0,2.0L Turbo,233 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",6.5s,231 km/h,5,380 litros,,,,,,verificar,True
+classe-c,mercedes,Classe C,2024,Sedan,444222.0,2.0L Turbo,204 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",6.9s,235 km/h,5,520 litros,,,,,,verificar,True
+classe-e,mercedes,Classe E,2024,Sedan,432738.0,2.0L Turbo,260 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.3s,253 km/h,5,520 litros,,,,,,verificar,True
+classe-s,mercedes,Classe S,2024,Sedan,428227.0,3.0L L6 Turbo Mild Hybrid,239 cv,52 kgfm,Automática 9 marchas,Gasolina,"9,5 km/l",6.6s,256 km/h,5,550 litros,,,,,,verificar,True
+gla,mercedes,GLA,2024,SUV,524429.0,2.0L Turbo,234 cv,25 kgfm,Automática 7 marchas (DCT),Gasolina,"10,5 km/l",5.9s,239 km/h,5,421 litros,,,,,,verificar,True
+glc,mercedes,GLC,2024,SUV,497070.0,2.0L Turbo,237 cv,40 kgfm,Automática 9 marchas,Gasolina,"10,2 km/l",6.7s,248 km/h,5,600 litros,,,,,,verificar,True
+gle,mercedes,GLE,2024,SUV,442065.0,3.0L V6 Turbo,223 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",5.5s,231 km/h,5,550 litros,,,,,,verificar,True
+gls,mercedes,GLS,2024,SUV,586391.0,3.0L V6 Turbo,251 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.7s,235 km/h,5,550 litros,,,,,,verificar,True
+amg-gt,mercedes,AMG GT,2024,Esportivo,646228.0,4.0L V8 Twin Turbo,547 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",3.6s,254 km/h,2,280 litros,,,,,,verificar,True
+a3,audi,A3,2024,Sedan,371147.0,2.0L 4 cilindros,282 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",6.0s,231 km/h,5,500 litros,,,,,,verificar,True
+a4,audi,A4,2024,Sedan,443876.0,2.0L Turbo,266 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.2s,236 km/h,5,520 litros,,,,,,verificar,True
+a6,audi,A6,2024,Sedan,370730.0,2.0L Turbo,285 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",5.8s,245 km/h,5,520 litros,,,,,,verificar,True
+a8,audi,A8,2024,Sedan,428746.0,3.0L V6 TFSI Mild Hybrid,274 cv,50 kgfm,Automática 8 marchas,Gasolina,"9,2 km/l",6.3s,236 km/h,5,565 litros,,,,,,verificar,True
+q3,audi,Q3,2024,SUV,424470.0,1.4L TFSI Turbo,201 cv,25 kgfm,Automática 7 marchas (S tronic),Gasolina,"11,5 km/l",6.2s,247 km/h,5,530 litros,,,,,,verificar,True
+q5,audi,Q5,2024,SUV,450280.0,2.0L TFSI Turbo,245 cv,37 kgfm,Automática 7 marchas (S tronic),Gasolina,"10,5 km/l",5.5s,258 km/h,5,520 litros,,,,,,verificar,True
+q7,audi,Q7,2024,SUV,565463.0,3.0L V6 Turbo,270 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.5s,236 km/h,5,550 litros,,,,,,verificar,True
+tt,audi,TT,2024,Esportivo,437059.0,3.0L Turbo 6 cilindros,241 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",7.0s,245 km/h,4,380 litros,,,,,,verificar,True
+r8,audi,R8,2024,Superesportivo,436727.0,5.2L V10 Aspirado,206 cv,57 kgfm,Automática 7 marchas (S Tronic),Gasolina,"6,5 km/l",6.4s,252 km/h,2,226 litros,,,,,,verificar,True
+up,volkswagen,up!,2024,Hatchback,109820.0,1.0L 3 cilindros,106 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,2 km/l",10.3s,178 km/h,4,285 litros,,,,,,verificar,True
+gol,volkswagen,Gol,2024,Hatchback,99720.0,1.0L 3 cilindros,101 cv,"10,8 kgfm",Manual 5 marchas,Flex,"14,0 km/l",11.0s,166 km/h,5,285 litros,,,,,,verificar,True
+voyage,volkswagen,Voyage,2024,Sedan,121300.0,1.6L 4 cilindros,107 cv,"16,0 kgfm",Manual 5 marchas,Flex,"12,8 km/l",9.6s,190 km/h,5,480 litros,,,,,,verificar,True
+polo,volkswagen,Polo,2024,Hatchback,92444.0,1.0L Turbo,90 cv,"20,4 kgfm",Automática 6 marchas,Flex,"13,5 km/l",10.8s,163 km/h,5,300 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.vw.com.br/pt/carros/polo.html,https://www.google.com/search?q=Volkswagen+Polo+concessionaria+oficial+Brasil,verificar,True
+polo-track,volkswagen,Polo Track,2024,Hatchback,84520.0,1.0L Turbo,86 cv,"20,4 kgfm",Automática 6 marchas,Flex,"13,2 km/l",11.7s,172 km/h,5,295 litros,,,,,,verificar,True
+virtus,volkswagen,Virtus,2024,Sedan,149103.0,1.0L Turbo,111 cv,"20,4 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.2s,193 km/h,5,521 litros,,,,,,verificar,True
+nivus,volkswagen,Nivus,2024,SUV,179799.0,1.0L Turbo,174 cv,"20,4 kgfm",Automática 6 marchas,Flex,"12,5 km/l",9.5s,204 km/h,5,415 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.vw.com.br/pt/carros/nivus.html,https://www.google.com/search?q=Volkswagen+Nivus+concessionaria+oficial+Brasil,verificar,True
+golf,volkswagen,Golf,2024,Hatchback,107523.0,1.4L Turbo,82 cv,"25,5 kgfm",Automática 8 marchas,Gasolina,"11,8 km/l",11.3s,165 km/h,5,380 litros,,,,,,verificar,True
+golf-gti,volkswagen,Golf GTI,2024,Esportivo,462646.0,2.0L Turbo,408 cv,"37,7 kgfm",Automática 7 marchas DSG,Gasolina,"10,2 km/l",4.8s,285 km/h,5,380 litros,,,,,,verificar,True
+golf-r,volkswagen,Golf R,2024,Esportivo,369671.0,2.0L Turbo,495 cv,"42,8 kgfm",Automática 7 marchas DSG,Gasolina,"8,9 km/l",4.0s,273 km/h,5,381 litros,,,,,,verificar,True
+jetta,volkswagen,Jetta,2024,Sedan,171041.0,1.4L Turbo,151 cv,"25,5 kgfm",Automática 8 marchas,Gasolina,"11,5 km/l",9.6s,203 km/h,5,510 litros,,,,,,verificar,True
+jetta-gli,volkswagen,Jetta GLI,2024,Esportivo,378081.0,2.0L Turbo,498 cv,"35,7 kgfm",Automática 7 marchas DSG,Gasolina,"10,0 km/l",4.6s,267 km/h,5,510 litros,,,,,,verificar,True
+passat,volkswagen,Passat,2024,Sedan,150974.0,2.0L Turbo,111 cv,"35,7 kgfm",Automática 7 marchas DSG,Gasolina,"10,5 km/l",9.7s,182 km/h,5,586 litros,,,,,,verificar,True
+arteon,volkswagen,Arteon,2024,Sedan,130103.0,2.0L Turbo,123 cv,"35,7 kgfm",Automática 7 marchas DSG,Gasolina,"9,8 km/l",11.4s,194 km/h,5,563 litros,,,,,,verificar,True
+t-cross,volkswagen,T-Cross,2024,SUV,190627.0,1.0L Turbo,177 cv,"20,4 kgfm",Automática 6 marchas,Flex,"12,3 km/l",8.9s,196 km/h,5,455 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.vw.com.br/pt/carros/t-cross.html,https://www.google.com/search?q=Volkswagen+T-Cross+concessionaria+oficial+Brasil,verificar,True
+taos,volkswagen,Taos,2024,SUV,151670.0,1.4L Turbo,156 cv,"25,5 kgfm",Automática 8 marchas,Gasolina,"11,2 km/l",10.4s,193 km/h,5,498 litros,,,,,,verificar,True
+tiguan,volkswagen,Tiguan,2024,SUV,197445.0,2.0L Turbo,145 cv,"35,7 kgfm",Automática 7 marchas DSG,Gasolina,"10,0 km/l",8.9s,205 km/h,5,615 litros,,,,,,verificar,True
+tiguan-allspace,volkswagen,Tiguan Allspace,2024,SUV,170441.0,2.0L Turbo,139 cv,"35,7 kgfm",Automática 7 marchas DSG,Gasolina,"9,7 km/l",9.4s,204 km/h,7,700 litros,,,,,,verificar,True
+touareg,volkswagen,Touareg,2024,SUV,154823.0,3.0L V6 Turbo Diesel,149 cv,"61,2 kgfm",Automática 8 marchas,Diesel,"9,5 km/l",10.4s,195 km/h,5,810 litros,,,,,,verificar,True
+atlas,volkswagen,Atlas,2024,SUV,220333.0,2.0L Turbo,131 cv,"37,7 kgfm",Automática 8 marchas,Gasolina,"9,2 km/l",9.6s,203 km/h,7,583 litros,,,,,,verificar,True
+id3,volkswagen,ID.3,2024,Hatchback Elétrico,121529.0,Motor Elétrico,122 cv,"31,6 kgfm",Automática,Elétrico,"6,2 km/kWh",10.1s,199 km/h,5,385 litros,,,,,,verificar,True
+id4,volkswagen,ID.4,2024,SUV Elétrico,236624.0,Motor Elétrico,159 cv,"31,6 kgfm",Automática,Elétrico,"5,8 km/kWh",8.8s,194 km/h,5,543 litros,,,,,,verificar,True
+id5,volkswagen,ID.5,2024,SUV Elétrico,235723.0,Motor Elétrico,176 cv,"46,9 kgfm",Automática,Elétrico,"5,5 km/kWh",9.0s,201 km/h,5,549 litros,,,,,,verificar,True
+id-buzz,volkswagen,ID.Buzz,2024,Van Elétrico,431263.0,Motor Elétrico,410 cv,"31,6 kgfm",Automática,Elétrico,"5,3 km/kWh",4.5s,273 km/h,7,1.121 litros,,,,,,verificar,True
+amarok,volkswagen,Amarok,2024,Pickup,339561.0,2.0L Turbo Diesel,206 cv,"42,8 kgfm",Automática 8 marchas,Diesel,"10,5 km/l",10.0s,183 km/h,5,1.222 litros (caçamba),,,,,,verificar,True
+saveiro,volkswagen,Saveiro,2024,Pickup,346896.0,1.6L 4 cilindros,226 cv,"16,0 kgfm",Manual 5 marchas,Flex,"11,8 km/l",9.0s,198 km/h,2,735 litros (caçamba),,,,,,verificar,True
+911,porsche,911 Carrera,2024,Esportivo,835000.0,3.0L Boxer 6 Bi-Turbo,385 cv,"45,9 kgfm",PDK 8 marchas,Gasolina,"8,0 km/l","4,2s",293 km/h,4,132 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+718,porsche,718 Cayman,2024,Esportivo,535000.0,2.0L Turbo Boxer 4,300 cv,"38,7 kgfm",PDK 7 marchas,Gasolina,"9,0 km/l","4,9s",275 km/h,2,150 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+panamera,porsche,Panamera,2024,Sedan,715000.0,2.9L V6 Bi-Turbo,330 cv,"45,9 kgfm",PDK 8 marchas,Gasolina,"8,5 km/l","5,6s",270 km/h,4,495 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+cayenne,porsche,Cayenne,2024,SUV,690000.0,3.0L V6 Turbo,353 cv,"51,0 kgfm",Tiptronic S 8 marchas,Gasolina,"7,5 km/l","6,0s",248 km/h,5,698 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+macan,porsche,Macan,2024,SUV,475000.0,2.0L Turbo 4 cilindros,265 cv,"40,8 kgfm",PDK 7 marchas,Gasolina,"8,5 km/l","6,4s",232 km/h,5,488 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+taycan,porsche,Taycan,2024,Sedan Elétrico,660000.0,Motor Elétrico (Bateria Performance),408 cv,"35,2 kgfm",Automática 2 marchas,Elétrico,"4,8 km/kWh","5,4s",230 km/h,4,407 litros,Tabela FIPE / Importação Referencial,2024-05-30,referencial,,,verificar,True
+corsa,opel,Corsa,2024,Hatchback,120607.0,1.0L Turbo,127 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.1s,197 km/h,5,300 litros,,,,,,verificar,True
+astra,opel,Astra,2024,Hatchback,121813.0,1.5L 4 cilindros,101 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.7s,184 km/h,5,330 litros,,,,,,verificar,True
+insignia,opel,Insignia,2024,Sedan,146474.0,2.0L 4 cilindros,126 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.7s,199 km/h,5,500 litros,,,,,,verificar,True
+mokka,opel,Mokka,2024,SUV,200848.0,1.5L Turbo,136 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.6s,200 km/h,5,420 litros,,,,,,verificar,True
+crossland,opel,Crossland,2024,SUV,187599.0,1.5L Turbo,143 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,198 km/h,5,420 litros,,,,,,verificar,True
+grandland,opel,Grandland,2024,SUV,229048.0,1.5L Turbo,164 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.9s,190 km/h,5,420 litros,,,,,,verificar,True
+combo,opel,Combo,2024,Van,115000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+vivaro,opel,Vivaro,2024,Van,145000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+ka,ford,Ka,2024,Hatchback,97969.0,1.0L 3 cilindros,107 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.0s,167 km/h,5,285 litros,,,,,,verificar,True
+fiesta,ford,Fiesta,2024,Hatchback,90592.0,1.0L Turbo,84 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.2s,172 km/h,5,300 litros,,,,,,verificar,True
+focus,ford,Focus,2024,Hatchback,130531.0,1.5L 4 cilindros,101 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.1s,189 km/h,5,330 litros,,,,,,verificar,True
+fusion,ford,Fusion,2024,Sedan,154014.0,2.0L 4 cilindros,121 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.8s,194 km/h,5,500 litros,,,,,,verificar,True
+taurus,ford,Taurus,2024,Sedan,148684.0,2.0L 4 cilindros,101 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",11.2s,192 km/h,5,500 litros,,,,,,verificar,True
+mustang,ford,Mustang,2024,Esportivo,380581.0,3.0L Turbo 6 cilindros,363 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.6s,257 km/h,4,380 litros,,,,,,verificar,True
+mustang-mach-e,ford,Mustang Mach-E,2024,SUV Elétrico,447039.0,Motor Elétrico,366 cv,43 kgfm,Automática,Elétrico,"6,0 km/kWh",4.3s,286 km/h,5,402 litros,,,,,,verificar,True
+ecosport,ford,EcoSport,2024,SUV,142259.0,1.3L Turbo,144 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.0s,201 km/h,5,400 litros,,,,,,verificar,True
+escape,ford,Escape,2024,SUV,207272.0,1.5L Turbo,137 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.5s,204 km/h,5,420 litros,,,,,,verificar,True
+bronco-sport,ford,Bronco Sport,2024,SUV,233292.0,1.5L Turbo,144 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.0s,209 km/h,5,420 litros,,,,,,verificar,True
+edge,ford,Edge,2024,SUV,149856.0,2.0L Turbo,137 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.8s,208 km/h,5,500 litros,,,,,,verificar,True
+explorer,ford,Explorer,2024,SUV,170460.0,2.0L Turbo,159 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.1s,200 km/h,5,500 litros,,,,,,verificar,True
+bronco,ford,Bronco,2024,SUV,209182.0,2.0L Turbo,176 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",10.5s,198 km/h,5,500 litros,,,,,,verificar,True
+expedition,ford,Expedition,2024,SUV,207030.0,3.0L V6 Turbo,175 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.1s,199 km/h,5,550 litros,,,,,,verificar,True
+ranger,ford,Ranger,2024,Pickup,256432.0,2.8L Turbo Diesel,205 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,191 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+ranger-raptor,ford,Ranger Raptor,2024,Pickup,310707.0,2.8L Turbo Diesel,183 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.6s,198 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+f150,ford,F-150,2024,Pickup,285387.0,2.8L Turbo Diesel,205 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.3s,186 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+f150-raptor,ford,F-150 Raptor,2024,Pickup,283941.0,2.8L Turbo Diesel,184 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,183 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+f150-lightning,ford,F-150 Lightning,2024,Pickup Elétrico,321611.0,Motor Elétrico Dual,200 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",10.4s,183 km/h,5,500 litros,,,,,,verificar,True
+f250,ford,F-250,2024,Pickup,336160.0,2.8L Turbo Diesel,201 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.1s,182 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+transit,ford,Transit,2024,Van,180000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+onix,chevrolet,Onix,2024,Hatchback,85834.0,1.0L Turbo,107 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.4s,163 km/h,5,300 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.chevrolet.com.br/carros/onix,https://www.google.com/search?q=Chevrolet+Onix+concessionaria+oficial+Brasil,verificar,True
+onix-joy,chevrolet,Onix Joy,2024,Hatchback,106782.0,1.0L 3 cilindros,97 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",11.7s,165 km/h,5,285 litros,,,,,,verificar,True
+onix-lt,chevrolet,Onix LT,2024,Hatchback,82630.0,1.0L Turbo,83 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.3s,167 km/h,5,300 litros,,,,,,verificar,True
+onix-premier,chevrolet,Onix Premier,2024,Hatchback,95741.0,1.0L Turbo,93 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.1s,167 km/h,5,300 litros,,,,,,verificar,True
+onix-plus,chevrolet,Onix Plus,2024,Sedan,101154.0,1.5L 4 cilindros,95 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",10.9s,172 km/h,5,470 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.chevrolet.com.br/carros/onix-plus,https://www.google.com/search?q=Chevrolet+Onix+Plus+concessionaria+oficial+Brasil,verificar,True
+onix-plus-premier,chevrolet,Onix Plus Premier,2024,Sedan,80339.0,1.6L 4 cilindros,82 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.6s,161 km/h,5,480 litros,,,,,,verificar,True
+spin,chevrolet,Spin,2024,Minivan,95000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+montana,chevrolet,Montana,2024,Pickup,285390.0,1.6L 4 cilindros,200 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",9.1s,184 km/h,2,650 litros (caçamba),,,,,,verificar,True
+montana-premier,chevrolet,Montana Premier,2024,Pickup,283191.0,1.6L 4 cilindros,219 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",9.6s,185 km/h,2,650 litros (caçamba),,,,,,verificar,True
+cruze,chevrolet,Cruze,2024,Sedan,442480.0,1.6L 4 cilindros,401 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",4.8s,270 km/h,5,480 litros,,,,,,verificar,True
+cruze-premier,chevrolet,Cruze Premier,2024,Sedan,392183.0,1.6L 4 cilindros,354 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",5.4s,276 km/h,5,480 litros,,,,,,verificar,True
+malibu,chevrolet,Malibu,2024,Sedan,130513.0,2.0L 4 cilindros,117 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.8s,198 km/h,5,500 litros,,,,,,verificar,True
+impala,chevrolet,Impala,2024,Sedan,112230.0,2.0L 4 cilindros,111 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.1s,189 km/h,5,500 litros,,,,,,verificar,True
+camaro,chevrolet,Camaro,2024,Esportivo,471127.0,3.0L Turbo 6 cilindros,370 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.5s,254 km/h,4,380 litros,,,,,,verificar,True
+camaro-ss,chevrolet,Camaro SS,2024,Esportivo,353554.0,3.0L Turbo 6 cilindros,430 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.2s,280 km/h,4,380 litros,,,,,,verificar,True
+camaro-zl1,chevrolet,Camaro ZL1,2024,Esportivo,493123.0,3.0L Turbo 6 cilindros,488 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.9s,250 km/h,4,380 litros,,,,,,verificar,True
+corvette,chevrolet,Corvette,2024,Superesportivo,472541.0,3.0L Turbo 6 cilindros,366 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.4s,284 km/h,4,380 litros,,,,,,verificar,True
+corvette-z06,chevrolet,Corvette Z06,2024,Superesportivo,351091.0,4.0L V8 Twin Turbo,363 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",5.0s,278 km/h,2,280 litros,,,,,,verificar,True
+tracker,chevrolet,Tracker,2024,SUV,148464.0,1.5L Turbo,162 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.0s,193 km/h,5,420 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.chevrolet.com.br/suvs/tracker,https://www.google.com/search?q=Chevrolet+Tracker+concessionaria+oficial+Brasil,verificar,True
+tracker-lt,chevrolet,Tracker LT,2024,SUV,181184.0,1.5L Turbo,176 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.7s,193 km/h,5,420 litros,,,,,,verificar,True
+tracker-premier,chevrolet,Tracker Premier,2024,SUV,227811.0,1.5L Turbo,171 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,203 km/h,5,420 litros,,,,,,verificar,True
+trailblazer,chevrolet,Trailblazer,2024,SUV,381793.0,1.5L Turbo,419 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",4.7s,270 km/h,5,420 litros,,,,,,verificar,True
+equinox,chevrolet,Equinox,2024,SUV,239001.0,1.5L Turbo,144 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.3s,198 km/h,5,420 litros,,,,,,verificar,True
+equinox-premier,chevrolet,Equinox Premier,2024,SUV,202783.0,2.0L Turbo,179 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.8s,193 km/h,5,500 litros,,,,,,verificar,True
+blazer,chevrolet,Blazer,2024,SUV,494441.0,2.0L Turbo,442 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",5.3s,280 km/h,5,500 litros,,,,,,verificar,True
+traverse,chevrolet,Traverse,2024,SUV,178460.0,2.0L Turbo,160 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",8.8s,206 km/h,5,500 litros,,,,,,verificar,True
+tahoe,chevrolet,Tahoe,2024,SUV,157115.0,3.0L V6 Turbo,163 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.1s,196 km/h,5,550 litros,,,,,,verificar,True
+suburban,chevrolet,Suburban,2024,SUV,198429.0,3.0L V6 Turbo,171 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.8s,207 km/h,5,550 litros,,,,,,verificar,True
+silverado,chevrolet,Silverado,2024,Pickup,320707.0,2.8L Turbo Diesel,225 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.1s,182 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+silverado-hd,chevrolet,Silverado HD,2024,Pickup,304940.0,2.8L Turbo Diesel,213 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.1s,187 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+colorado,chevrolet,Colorado,2024,Pickup,338159.0,2.8L Turbo Diesel,213 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.4s,193 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+s10,chevrolet,S10,2024,Pickup,270765.0,2.8L Turbo Diesel,198 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.3s,189 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+s10-midnight,chevrolet,S10 Midnight,2024,Pickup,282171.0,2.8L Turbo Diesel,229 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,198 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+s10-high-country,chevrolet,S10 High Country,2024,Pickup,346565.0,2.8L Turbo Diesel,192 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,194 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+bolt-ev,chevrolet,Bolt EV,2024,Hatchback Elétrico,117967.0,Motor Elétrico,105 cv,36 kgfm,Automática,Elétrico,"6,8 km/kWh",11.4s,199 km/h,5,478 litros,,,,,,verificar,True
+bolt-euv,chevrolet,Bolt EUV,2024,SUV Elétrico,235326.0,Motor Elétrico,133 cv,36 kgfm,Automática,Elétrico,"6,7 km/kWh",8.6s,201 km/h,5,567 litros,,,,,,verificar,True
+blazer-ev,chevrolet,Blazer EV,2024,SUV Elétrico,386021.0,Motor Elétrico,483 cv,45 kgfm,Automática,Elétrico,"6,2 km/kWh",5.1s,288 km/h,5,893 litros,,,,,,verificar,True
+equinox-ev,chevrolet,Equinox EV,2024,SUV Elétrico,182497.0,Motor Elétrico,170 cv,32 kgfm,Automática,Elétrico,"6,5 km/kWh",9.1s,191 km/h,5,748 litros,,,,,,verificar,True
+charger,dodge,Charger,2024,Sedan,106123.0,2.0L Turbo,138 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",9.5s,186 km/h,5,520 litros,,,,,,verificar,True
+challenger,dodge,Challenger,2024,Esportivo,403593.0,2.0L Turbo,447 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",5.2s,272 km/h,4,350 litros,,,,,,verificar,True
+durango,dodge,Durango,2024,SUV,172653.0,2.0L Turbo,176 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",10.5s,192 km/h,5,500 litros,,,,,,verificar,True
+ram1500,dodge,RAM 1500,2024,Pickup,337330.0,2.8L Turbo Diesel,197 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.3s,185 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+renegade,jeep,Renegade,2024,SUV,179632.0,1.5L Turbo,132 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,204 km/h,5,420 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://renegade.jeep.com.br/,https://www.google.com/search?q=Jeep+Renegade+concessionaria+oficial+Brasil,verificar,True
+compass,jeep,Compass,2024,SUV,213718.0,1.5L Turbo,163 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.8s,197 km/h,5,420 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://compass.jeep.com.br/,https://www.google.com/search?q=Jeep+Compass+concessionaria+oficial+Brasil,verificar,True
+cherokee,jeep,Cherokee,2024,SUV,217673.0,2.0L Turbo,178 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",10.2s,206 km/h,5,500 litros,,,,,,verificar,True
+grand-cherokee,jeep,Grand Cherokee,2024,SUV,179934.0,3.0L V6 Turbo,176 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.4s,195 km/h,5,550 litros,,,,,,verificar,True
+wrangler,jeep,Wrangler,2024,SUV,239622.0,2.0L Turbo,142 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.9s,205 km/h,5,500 litros,,,,,,verificar,True
+gladiator,jeep,Gladiator,2024,Pickup,337547.0,2.8L Turbo Diesel,214 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.4s,185 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+model3,tesla,Model 3 Long Range,2024,Sedan Elétrico,399000.0,Motores Elétricos Dual,394 cv,52 kgfm,Automática 1 marcha,Elétrico,"6,8 km/kWh","4,4s",233 km/h,5,594 litros,Importação Direta Estimada,2024-05-30,estimado,,,verificar,True
+models,tesla,Model S Plaid,2024,Sedan Elétrico,1150000.0,Três Motores Elétricos,1020 cv,145 kgfm,Automática 1 marcha,Elétrico,"4,8 km/kWh","2,1s",322 km/h,5,793 litros,Importação Direta Estimada,2024-05-30,estimado,,,verificar,True
+modelx,tesla,Model X Plaid,2024,SUV Elétrico,1250000.0,Três Motores Elétricos,1020 cv,145 kgfm,Automática 1 marcha,Elétrico,"4,5 km/kWh","2,6s",262 km/h,6,1050 litros,Importação Direta Estimada,2024-05-30,estimado,,,verificar,True
+modely,tesla,Model Y Long Range,2024,SUV Elétrico,440000.0,Motores Elétricos Dual,384 cv,52 kgfm,Automática 1 marcha,Elétrico,"6,5 km/kWh","5,0s",217 km/h,5,854 litros,Importação Direta Estimada,2024-05-30,estimado,,,verificar,True
+cybertruck,tesla,Cybertruck AWD,2024,Pickup Elétrico,1500000.0,Motores Elétricos Dual,600 cv,102 kgfm,Automática 1 marcha,Elétrico,"4,2 km/kWh","4,3s",180 km/h,5,1900 litros,Importação Direta Estimada,2024-05-30,estimado,,,verificar,True
+ct4,cadillac,CT4,2024,Sedan,140640.0,2.0L Turbo,132 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.2s,190 km/h,5,520 litros,,,,,,verificar,True
+ct4-v,cadillac,CT4-V,2024,Esportivo,436773.0,3.0L Turbo 6 cilindros,448 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.5s,263 km/h,4,380 litros,,,,,,verificar,True
+ct5,cadillac,CT5,2024,Sedan,104203.0,2.0L Turbo,125 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.0s,191 km/h,5,520 litros,,,,,,verificar,True
+ct5-v,cadillac,CT5-V,2024,Esportivo,445666.0,3.0L Turbo 6 cilindros,469 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.6s,287 km/h,4,380 litros,,,,,,verificar,True
+ct6,cadillac,CT6,2024,Sedan,106779.0,2.0L Turbo,133 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.2s,181 km/h,5,520 litros,,,,,,verificar,True
+xt4,cadillac,XT4,2024,SUV,235267.0,2.0L Turbo,172 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",8.6s,191 km/h,5,500 litros,,,,,,verificar,True
+xt5,cadillac,XT5,2024,SUV,141177.0,3.0L V6 Turbo,145 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.5s,198 km/h,5,550 litros,,,,,,verificar,True
+xt6,cadillac,XT6,2024,SUV,228710.0,3.0L V6 Turbo,137 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.3s,200 km/h,5,550 litros,,,,,,verificar,True
+escalade,cadillac,Escalade,2024,SUV,143033.0,3.0L V6 Turbo,158 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.9s,201 km/h,5,550 litros,,,,,,verificar,True
+escalade-v,cadillac,Escalade-V,2024,SUV,143515.0,3.0L V6 Turbo,136 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.7s,209 km/h,5,550 litros,,,,,,verificar,True
+lyriq,cadillac,Lyriq,2024,SUV Elétrico,140122.0,Motor Elétrico Dual,153 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.2s,191 km/h,5,500 litros,,,,,,verificar,True
+terrain,gmc,Terrain,2024,SUV,232251.0,2.0L Turbo,148 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.3s,203 km/h,5,500 litros,,,,,,verificar,True
+acadia,gmc,Acadia,2024,SUV,184613.0,2.0L Turbo,170 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.6s,204 km/h,5,500 litros,,,,,,verificar,True
+yukon,gmc,Yukon,2024,SUV,158335.0,3.0L V6 Turbo,151 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.9s,197 km/h,5,550 litros,,,,,,verificar,True
+yukon-xl,gmc,Yukon XL,2024,SUV,232311.0,3.0L V6 Turbo,145 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.7s,201 km/h,5,550 litros,,,,,,verificar,True
+yukon-denali,gmc,Yukon Denali,2024,SUV,141015.0,3.0L V6 Turbo,167 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.5s,198 km/h,5,550 litros,,,,,,verificar,True
+hummer-ev,gmc,Hummer EV,2024,SUV Elétrico,200396.0,Motor Elétrico Dual,136 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.2s,196 km/h,5,500 litros,,,,,,verificar,True
+canyon,gmc,Canyon,2024,Pickup,271924.0,2.8L Turbo Diesel,193 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,198 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+sierra-1500,gmc,Sierra 1500,2024,Pickup,286237.0,2.8L Turbo Diesel,228 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.2s,191 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+sierra-2500,gmc,Sierra 2500,2024,Pickup,288728.0,2.8L Turbo Diesel,215 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,195 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+sierra-denali,gmc,Sierra Denali,2024,Pickup,269738.0,2.8L Turbo Diesel,198 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,181 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+488,ferrari,488 GTB,2024,Superesportivo,5597443.0,6.5L V12,615 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.1s,322 km/h,2,150 litros,,,,,,verificar,True
+f8,ferrari,F8 Tributo,2024,Superesportivo,4274828.0,6.5L V12,866 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.6s,337 km/h,2,150 litros,,,,,,verificar,True
+sf90,ferrari,SF90 Stradale,2024,Superesportivo,5713450.0,6.5L V12,713 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.4s,332 km/h,2,150 litros,,,,,,verificar,True
+roma,ferrari,Roma,2024,Esportivo,5815787.0,6.5L V12,632 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.4s,345 km/h,2,150 litros,,,,,,verificar,True
+portofino,ferrari,Portofino,2024,Esportivo,5886386.0,6.5L V12,678 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.8s,346 km/h,2,150 litros,,,,,,verificar,True
+812,ferrari,812 Superfast,2024,Superesportivo,5670636.0,6.5L V12,611 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.0s,324 km/h,2,150 litros,,,,,,verificar,True
+huracan,lamborghini,Huracán,2024,Superesportivo,4187035.0,6.5L V12,726 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.2s,342 km/h,2,150 litros,,,,,,verificar,True
+aventador,lamborghini,Aventador,2024,Superesportivo,6164773.0,6.5L V12,773 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.7s,338 km/h,2,150 litros,,,,,,verificar,True
+urus,lamborghini,Urus,2024,SUV,3570791.0,3.0L V6 Turbo,778 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",3.3s,340 km/h,5,550 litros,,,,,,verificar,True
+revuelto,lamborghini,Revuelto,2024,Superesportivo,4278450.0,6.5L V12,609 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.4s,325 km/h,2,150 litros,,,,,,verificar,True
+mobi-like,fiat,Mobi Like 1.0,2024,Hatchback,85268.0,1.0L Turbo,103 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.7s,165 km/h,5,300 litros,,,,,,verificar,True
+argo-drive-10,fiat,Argo Drive 1.0,2024,Hatchback,97106.0,1.0L Turbo,87 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.3s,177 km/h,5,300 litros,,,,,,verificar,True
+argo-drive-13,fiat,Argo Drive 1.3,2024,Hatchback,102131.0,1.0L Turbo,89 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.4s,174 km/h,5,300 litros,,,,,,verificar,True
+argo-drive-13-at,fiat,Argo Drive 1.3 AT,2024,Hatchback,97702.0,1.5L 4 cilindros,94 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",11.8s,179 km/h,5,330 litros,,,,,,verificar,True
+argo-trekking,fiat,Argo Trekking 1.3 AT,2024,Hatchback,88040.0,1.5L 4 cilindros,94 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",11.6s,167 km/h,5,330 litros,,,,,,verificar,True
+cronos-drive-10,fiat,Cronos Drive 1.0,2024,Sedan,130709.0,1.6L 4 cilindros,129 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.8s,186 km/h,5,480 litros,,,,,,verificar,True
+cronos-drive-13-at,fiat,Cronos Drive 1.3 AT,2024,Sedan,155518.0,1.6L 4 cilindros,126 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",9.6s,184 km/h,5,480 litros,,,,,,verificar,True
+cronos-precision-13-at,fiat,Cronos Precision 1.3 AT,2024,Sedan,140189.0,1.6L 4 cilindros,109 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.2s,183 km/h,5,480 litros,,,,,,verificar,True
+pulse-drive,fiat,Pulse Drive T200,2024,SUV,157248.0,1.3L Turbo,147 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.3s,199 km/h,5,400 litros,,,,,,verificar,True
+pulse-impetus,fiat,Pulse Impetus T200 AT,2024,SUV,213424.0,1.5L Turbo,156 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,209 km/h,5,420 litros,,,,,,verificar,True
+pulse-audace,fiat,Pulse Audace T200 AT,2024,SUV,207549.0,1.5L Turbo,137 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.6s,196 km/h,5,420 litros,,,,,,verificar,True
+fastback-turbo,fiat,Fastback Turbo 200 AT,2024,SUV Coupé,197522.0,2.0L 4 cilindros,165 cv,20 kgfm,Automática 6 marchas,Flex,"11,0 km/l",9.9s,193 km/h,5,450 litros,,,,,,verificar,True
+fastback-impetus,fiat,Fastback Impetus T200 AT,2024,SUV Coupé,218585.0,2.0L 4 cilindros,137 cv,20 kgfm,Automática 6 marchas,Flex,"11,0 km/l",10.2s,190 km/h,5,450 litros,,,,,,verificar,True
+fastback-audace,fiat,Fastback Audace T270 AT,2024,SUV Coupé,161363.0,2.0L 4 cilindros,162 cv,20 kgfm,Automática 6 marchas,Flex,"11,0 km/l",9.1s,204 km/h,5,450 litros,,,,,,verificar,True
+fastback-abarth,fiat,Fastback Abarth,2024,SUV Coupé,200520.0,2.0L 4 cilindros,134 cv,20 kgfm,Automática 6 marchas,Flex,"11,0 km/l",10.3s,191 km/h,5,450 litros,,,,,,verificar,True
+strada-endurance-13,fiat,Strada Endurance 1.3,2024,Pickup,311022.0,1.6L 4 cilindros,208 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",9.5s,187 km/h,2,650 litros (caçamba),,,,,,verificar,True
+strada-endurance-13-cd,fiat,Strada Endurance 1.3 Cabine Dupla,2024,Pickup,328672.0,1.6L 4 cilindros,183 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",9.7s,195 km/h,2,650 litros (caçamba),,,,,,verificar,True
+strada-volcano-t200,fiat,Strada Volcano T200,2024,Pickup,292770.0,1.6L 4 cilindros,225 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",10.1s,196 km/h,2,650 litros (caçamba),,,,,,verificar,True
+strada-volcano-t200-at,fiat,Strada Volcano T200 AT,2024,Pickup,305221.0,1.6L 4 cilindros,197 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",10.5s,196 km/h,2,650 litros (caçamba),,,,,,verificar,True
+toro-endurance,fiat,Toro Endurance 1.3 Turbo,2024,Pickup,339665.0,2.8L Turbo Diesel,200 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,184 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+toro-freedom,fiat,Toro Freedom 1.3 Turbo AT,2024,Pickup,319014.0,2.8L Turbo Diesel,181 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,191 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+toro-volcano,fiat,Toro Volcano 2.0 Diesel AT,2024,Pickup,301589.0,2.8L Turbo Diesel,191 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.5s,188 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+toro-ultra,fiat,Toro Ultra 2.0 Diesel AT,2024,Pickup,306378.0,2.8L Turbo Diesel,190 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.7s,192 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+titano-endurance,fiat,Titano Endurance 2.2 Diesel,2024,Pickup,309099.0,2.8L Turbo Diesel,191 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,194 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+titano-volcano,fiat,Titano Volcano 2.2 Diesel AT,2024,Pickup,263469.0,2.8L Turbo Diesel,226 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.4s,184 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+500e,fiat,500e,2024,Hatchback Elétrico,145897.0,Motor Elétrico,120 cv,22 kgfm,Automática,Elétrico,"7,1 km/kWh",10.9s,180 km/h,5,185 litros,,,,,,verificar,True
+ducato-cargo,fiat,Ducato Cargo,2024,Van,100399.0,2.0L 4 cilindros,102 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",10.9s,171 km/h,7,850 litros,,,,,,verificar,True
+ducato-minibus,fiat,Ducato Minibus,2024,Van,205000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+giulietta,alfa-romeo,Giulietta,2024,Hatchback,146942.0,2.0L Turbo,125 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",10.4s,190 km/h,5,380 litros,,,,,,verificar,True
+giulia,alfa-romeo,Giulia,2024,Sedan,136560.0,2.0L Turbo,122 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",11.3s,182 km/h,5,520 litros,,,,,,verificar,True
+giulia-quadrifoglio,alfa-romeo,Giulia Quadrifoglio,2024,Esportivo,436752.0,3.0L Turbo 6 cilindros,374 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",5.2s,256 km/h,4,380 litros,,,,,,verificar,True
+tonale,alfa-romeo,Tonale,2024,SUV,140803.0,2.0L Turbo,155 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",8.7s,205 km/h,5,500 litros,,,,,,verificar,True
+stelvio,alfa-romeo,Stelvio,2024,SUV,219069.0,2.0L Turbo,167 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.5s,200 km/h,5,500 litros,,,,,,verificar,True
+stelvio-quadrifoglio,alfa-romeo,Stelvio Quadrifoglio,2024,SUV,169351.0,3.0L V6 Turbo,170 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.6s,192 km/h,5,550 litros,,,,,,verificar,True
+4c,alfa-romeo,4C,2024,Esportivo,353600.0,3.0L Turbo 6 cilindros,365 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.9s,257 km/h,4,380 litros,,,,,,verificar,True
+ghibli,maserati,Ghibli,2024,Sedan,5504607.0,2.0L Turbo,796 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",2.6s,334 km/h,5,520 litros,,,,,,verificar,True
+ghibli-trofeo,maserati,Ghibli Trofeo,2024,Esportivo,6308074.0,4.0L V8 Twin Turbo,878 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",2.6s,347 km/h,2,280 litros,,,,,,verificar,True
+quattroporte,maserati,Quattroporte,2024,Sedan,6114649.0,2.0L Turbo,619 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",2.9s,347 km/h,5,520 litros,,,,,,verificar,True
+quattroporte-trofeo,maserati,Quattroporte Trofeo,2024,Esportivo,5627749.0,4.0L V8 Twin Turbo,752 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",2.8s,338 km/h,2,280 litros,,,,,,verificar,True
+grecale,maserati,Grecale,2024,SUV,5536771.0,3.0L V6 Turbo,872 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",2.7s,327 km/h,5,550 litros,,,,,,verificar,True
+levante,maserati,Levante,2024,SUV,4445764.0,3.0L V6 Turbo,691 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",2.8s,345 km/h,5,550 litros,,,,,,verificar,True
+levante-trofeo,maserati,Levante Trofeo,2024,SUV,4355909.0,3.0L V6 Turbo,769 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",3.0s,325 km/h,5,550 litros,,,,,,verificar,True
+mc20,maserati,MC20,2024,Superesportivo,4595031.0,6.5L V12,709 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.1s,320 km/h,2,150 litros,,,,,,verificar,True
+granturismo,maserati,GranTurismo,2024,Esportivo,5559121.0,4.0L V8 Twin Turbo,787 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",3.5s,333 km/h,2,280 litros,,,,,,verificar,True
+grancabrio,maserati,GranCabrio,2024,Esportivo,5427553.0,4.0L V8 Twin Turbo,706 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",3.1s,344 km/h,2,280 litros,,,,,,verificar,True
+208,peugeot,208,2024,Hatchback,82321.0,1.0L Turbo,102 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",12.0s,176 km/h,5,300 litros,,,,,,verificar,True
+208-gt,peugeot,208 GT,2024,Hatchback,96726.0,1.5L 4 cilindros,103 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",11.0s,172 km/h,5,330 litros,,,,,,verificar,True
+2008,peugeot,2008,2024,SUV,222291.0,1.5L Turbo,147 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.1s,190 km/h,5,420 litros,,,,,,verificar,True
+2008-gt,peugeot,2008 GT,2024,SUV,227505.0,1.5L Turbo,165 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,205 km/h,5,420 litros,,,,,,verificar,True
+308,peugeot,308,2024,Hatchback,104181.0,1.5L 4 cilindros,122 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.3s,194 km/h,5,330 litros,,,,,,verificar,True
+308-gt,peugeot,308 GT,2024,Sedan,107580.0,2.0L 4 cilindros,123 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",11.0s,182 km/h,5,500 litros,,,,,,verificar,True
+408,peugeot,408,2024,Sedan,107241.0,1.6L 4 cilindros,122 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",11.1s,180 km/h,5,480 litros,,,,,,verificar,True
+508,peugeot,508,2024,Sedan,133866.0,2.0L 4 cilindros,101 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.5s,196 km/h,5,500 litros,,,,,,verificar,True
+3008,peugeot,3008,2024,SUV,216212.0,1.5L Turbo,176 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.0s,193 km/h,5,420 litros,,,,,,verificar,True
+3008-gt,peugeot,3008 GT,2024,SUV,199217.0,1.5L Turbo,175 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,208 km/h,5,420 litros,,,,,,verificar,True
+5008,peugeot,5008,2024,SUV,232491.0,1.5L Turbo,144 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,202 km/h,5,420 litros,,,,,,verificar,True
+rifter,peugeot,Rifter,2024,Van,125000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+partner,peugeot,Partner,2024,Van,115000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+expert,peugeot,Expert,2024,Van,145000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+boxer,peugeot,Boxer,2024,Van,165000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+e-208,peugeot,e-208,2024,Hatchback Elétrico,101214.0,Motor Elétrico,97 cv,26 kgfm,Automática,Elétrico,"6,2 km/kWh",11.7s,173 km/h,5,311 litros,,,,,,verificar,True
+e-2008,peugeot,e-2008,2024,SUV Elétrico,165952.0,Motor Elétrico,143 cv,26 kgfm,Automática,Elétrico,"6,0 km/kWh",9.0s,195 km/h,5,405 litros,,,,,,verificar,True
+kwid,renault,Kwid,2024,Hatchback,101348.0,1.0L 3 cilindros,99 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",12.0s,163 km/h,5,285 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.renault.com.br/veiculos/kwid.html,https://www.google.com/search?q=Renault+Kwid+concessionaria+oficial+Brasil,verificar,True
+kwid-zen,renault,Kwid Zen,2024,Hatchback,385885.0,1.0L Turbo,441 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",4.5s,257 km/h,5,300 litros,,,,,,verificar,True
+kwid-intense,renault,Kwid Intense,2024,Hatchback,105650.0,1.0L Turbo,102 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.8s,175 km/h,5,300 litros,,,,,,verificar,True
+kwid-outsider,renault,Kwid Outsider,2024,Hatchback,99341.0,1.0L Turbo,88 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.2s,163 km/h,5,300 litros,,,,,,verificar,True
+sandero,renault,Sandero,2024,Hatchback,108979.0,1.0L Turbo,99 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.2s,177 km/h,5,300 litros,,,,,,verificar,True
+sandero-zen,renault,Sandero Zen,2024,Hatchback,427903.0,1.0L Turbo,357 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",4.6s,265 km/h,5,300 litros,,,,,,verificar,True
+sandero-intense,renault,Sandero Intense,2024,Hatchback,106116.0,1.0L Turbo,96 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.1s,175 km/h,5,300 litros,,,,,,verificar,True
+sandero-rs,renault,Sandero R.S.,2024,Esportivo,402478.0,2.0L Turbo,412 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",4.8s,281 km/h,4,350 litros,,,,,,verificar,True
+logan,renault,Logan,2024,Sedan,145457.0,1.5L 4 cilindros,130 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",9.7s,180 km/h,5,470 litros,,,,,,verificar,True
+logan-zen,renault,Logan Zen,2024,Sedan,436626.0,1.6L 4 cilindros,469 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",4.3s,262 km/h,5,480 litros,,,,,,verificar,True
+logan-intense,renault,Logan Intense,2024,Sedan,112644.0,1.6L 4 cilindros,105 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.9s,183 km/h,5,480 litros,,,,,,verificar,True
+kardian,renault,Kardian,2024,SUV,183154.0,1.3L Turbo,171 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.5s,199 km/h,5,400 litros,,,,,,verificar,True
+kardian-zen,renault,Kardian Zen,2024,SUV,463187.0,1.3L Turbo,407 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",4.8s,270 km/h,5,400 litros,,,,,,verificar,True
+kardian-intense,renault,Kardian Intense,2024,SUV,166105.0,1.3L Turbo,145 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.1s,201 km/h,5,400 litros,,,,,,verificar,True
+duster,renault,Duster,2024,SUV,201493.0,1.3L Turbo,133 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,190 km/h,5,400 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.renault.com.br/veiculos/duster.html,https://www.google.com/search?q=Renault+Duster+concessionaria+oficial+Brasil,verificar,True
+duster-zen,renault,Duster Zen,2024,SUV,471949.0,1.3L Turbo,399 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",4.1s,269 km/h,5,400 litros,,,,,,verificar,True
+duster-intense,renault,Duster Intense,2024,SUV,210323.0,1.5L Turbo,135 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.5s,209 km/h,5,420 litros,,,,,,verificar,True
+captur,renault,Captur,2024,SUV,238053.0,1.3L Turbo,166 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.9s,208 km/h,5,400 litros,,,,,,verificar,True
+captur-zen,renault,Captur Zen,2024,SUV,460729.0,1.5L Turbo,499 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",4.1s,269 km/h,5,420 litros,,,,,,verificar,True
+captur-intense,renault,Captur Intense,2024,SUV,208112.0,1.5L Turbo,162 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,200 km/h,5,420 litros,,,,,,verificar,True
+captur-bose,renault,Captur Bose,2024,SUV,157484.0,1.5L Turbo,146 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,190 km/h,5,420 litros,,,,,,verificar,True
+arkana,renault,Arkana,2024,SUV,169841.0,1.5L Turbo,150 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.2s,206 km/h,5,420 litros,,,,,,verificar,True
+arkana-zen,renault,Arkana Zen,2024,SUV,418378.0,1.5L Turbo,391 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",4.0s,271 km/h,5,420 litros,,,,,,verificar,True
+arkana-intense,renault,Arkana Intense,2024,SUV,173103.0,1.5L Turbo,166 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.1s,203 km/h,5,420 litros,,,,,,verificar,True
+koleos,renault,Koleos,2024,SUV,181906.0,1.5L Turbo,138 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.3s,193 km/h,5,420 litros,,,,,,verificar,True
+oroch,renault,Oroch,2024,Pickup,308289.0,1.6L 4 cilindros,191 cv,16 kgfm,Manual 5 marchas,Flex,"11,0 km/l",10.5s,184 km/h,2,650 litros (caçamba),,,,,,verificar,True
+master,renault,Master,2024,Van,195000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+kangoo,renault,Kangoo,2024,Van,81610.0,2.0L 4 cilindros,90 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",10.0s,160 km/h,7,850 litros,,,,,,verificar,True
+megane-e-tech,renault,Megane E-Tech,2024,Hatchback Elétrico,117269.0,Motor Elétrico,124 cv,30 kgfm,Automática,Elétrico,"6,1 km/kWh",10.1s,188 km/h,5,440 litros,,,,,,verificar,True
+zoe,renault,Zoe,2024,Hatchback Elétrico,358260.0,Motor Elétrico,468 cv,25 kgfm,Automática,Elétrico,"6,5 km/kWh",4.8s,266 km/h,5,338 litros,,,,,,verificar,True
+c3,citroen,C3,2024,Hatchback,80981.0,1.0L Turbo,99 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.8s,179 km/h,5,300 litros,,,,,,verificar,True
+c4-cactus,citroen,C4 Cactus,2024,SUV,173094.0,1.3L Turbo,149 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.2s,193 km/h,5,400 litros,,,,,,verificar,True
+c3-aircross,citroen,C3 Aircross,2024,SUV,215230.0,1.3L Turbo,141 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,201 km/h,5,400 litros,,,,,,verificar,True
+basalt,citroen,Basalt,2024,SUV,185534.0,1.5L Turbo,163 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.6s,192 km/h,5,420 litros,,,,,,verificar,True
+hb20,hyundai,HB20,2024,Hatchback,90793.0,1.0L Turbo,89 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",12.0s,170 km/h,5,300 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.hyundai.com.br/veiculos/hb20,https://www.google.com/search?q=Hyundai+HB20+concessionaria+oficial+Brasil,verificar,True
+creta,hyundai,Creta,2024,SUV,192568.0,1.5L Turbo,160 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.6s,196 km/h,5,420 litros,Site oficial da marca no Brasil / preço público sugerido quando disponível,2026-05-29,oficial,https://www.hyundai.com.br/veiculos/creta,https://www.google.com/search?q=Hyundai+Creta+concessionaria+oficial+Brasil,verificar,True
+tucson,hyundai,Tucson,2024,SUV,162607.0,1.5L Turbo,159 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,208 km/h,5,420 litros,,,,,,verificar,True
+santa-fe,hyundai,Santa Fe,2024,SUV,195310.0,2.0L Turbo,142 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.5s,196 km/h,5,500 litros,,,,,,verificar,True
+palisade,hyundai,Palisade,2024,SUV,230683.0,3.0L V6 Turbo,144 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.5s,198 km/h,5,550 litros,,,,,,verificar,True
+elantra,hyundai,Elantra,2024,Sedan,110580.0,1.6L 4 cilindros,125 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",9.7s,181 km/h,5,480 litros,,,,,,verificar,True
+sonata,hyundai,Sonata,2024,Sedan,115684.0,2.0L 4 cilindros,114 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",9.6s,182 km/h,5,500 litros,,,,,,verificar,True
+ioniq5,hyundai,Ioniq 5,2024,SUV Elétrico,218551.0,Motor Elétrico,134 cv,35 kgfm,Automática,Elétrico,"6,1 km/kWh",9.8s,191 km/h,5,527 litros,,,,,,verificar,True
+picanto,kia,Picanto,2024,Hatchback,101783.0,1.0L Turbo,101 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.4s,161 km/h,5,300 litros,,,,,,verificar,True
+rio,kia,Rio,2024,Hatchback,109495.0,1.0L Turbo,131 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",10.1s,181 km/h,5,300 litros,,,,,,verificar,True
+seltos,kia,Seltos,2024,SUV,179922.0,1.5L Turbo,130 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.7s,208 km/h,5,420 litros,,,,,,verificar,True
+sportage,kia,Sportage,2024,SUV,182400.0,1.5L Turbo,158 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.5s,202 km/h,5,420 litros,,,,,,verificar,True
+sorento,kia,Sorento,2024,SUV,235598.0,2.0L Turbo,138 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.8s,202 km/h,5,500 litros,,,,,,verificar,True
+carnival,kia,Carnival,2024,Minivan,280000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+k5,kia,K5,2024,Sedan,120158.0,2.0L 4 cilindros,138 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.2s,188 km/h,5,500 litros,,,,,,verificar,True
+ev6,kia,EV6,2024,SUV Elétrico,160513.0,Motor Elétrico,173 cv,35 kgfm,Automática,Elétrico,"6,3 km/kWh",10.2s,195 km/h,5,490 litros,,,,,,verificar,True
+stinger,kia,Stinger,2024,Esportivo,422768.0,2.0L Turbo,407 cv,35 kgfm,Automática 7 marchas,Gasolina,"9,2 km/l",5.3s,259 km/h,4,350 litros,,,,,,verificar,True
+g70,genesis,G70,2024,Sedan,131092.0,2.0L Turbo,124 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",9.8s,197 km/h,5,520 litros,,,,,,verificar,True
+g80,genesis,G80,2024,Sedan,157345.0,2.0L Turbo,122 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.2s,193 km/h,5,520 litros,,,,,,verificar,True
+g90,genesis,G90,2024,Sedan,130665.0,2.0L Turbo,135 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.7s,180 km/h,5,520 litros,,,,,,verificar,True
+gv70,genesis,GV70,2024,SUV,189589.0,3.0L V6 Turbo,151 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.3s,201 km/h,5,550 litros,,,,,,verificar,True
+gv80,genesis,GV80,2024,SUV,209700.0,3.0L V6 Turbo,172 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.8s,201 km/h,5,550 litros,,,,,,verificar,True
+xe,jaguar,XE,2024,Sedan,395527.0,2.0L Turbo,294 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",5.5s,238 km/h,5,520 litros,,,,,,verificar,True
+xf,jaguar,XF,2024,Sedan,443679.0,2.0L Turbo,258 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.4s,250 km/h,5,520 litros,,,,,,verificar,True
+f-pace,jaguar,F-PACE,2024,SUV,549224.0,3.0L V6 Turbo,260 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.6s,244 km/h,5,550 litros,,,,,,verificar,True
+e-pace,jaguar,E-PACE,2024,SUV,418420.0,2.0L Turbo,296 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",6.8s,234 km/h,5,500 litros,,,,,,verificar,True
+f-type,jaguar,F-TYPE,2024,Esportivo,422534.0,3.0L Turbo 6 cilindros,201 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",7.1s,240 km/h,4,380 litros,,,,,,verificar,True
+defender,land-rover,Defender,2024,SUV,518417.0,3.0L V6 Turbo,259 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.9s,249 km/h,5,550 litros,,,,,,verificar,True
+discovery,land-rover,Discovery,2024,SUV,463025.0,3.0L V6 Turbo,278 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",5.9s,232 km/h,5,550 litros,,,,,,verificar,True
+discovery-sport,land-rover,Discovery Sport,2024,SUV,586735.0,3.0L V6 Turbo,213 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.9s,233 km/h,5,550 litros,,,,,,verificar,True
+range-rover,land-rover,Range Rover,2024,SUV,473043.0,3.0L V6 Turbo,267 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.2s,259 km/h,5,550 litros,,,,,,verificar,True
+range-rover-sport,land-rover,Range Rover Sport,2024,SUV,433860.0,3.0L V6 Turbo,265 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.8s,235 km/h,5,550 litros,,,,,,verificar,True
+range-rover-evoque,land-rover,Range Rover Evoque,2024,SUV,413379.0,3.0L V6 Turbo,255 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",6.9s,250 km/h,5,550 litros,,,,,,verificar,True
+cooper,mini,Cooper,2024,Hatchback,119074.0,2.0L Turbo,130 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",11.2s,194 km/h,5,380 litros,,,,,,verificar,True
+cooper-s,mini,Cooper S,2024,Hatchback,156439.0,2.0L Turbo,132 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",10.3s,193 km/h,5,380 litros,,,,,,verificar,True
+countryman,mini,Countryman,2024,SUV,236244.0,2.0L Turbo,145 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.3s,200 km/h,5,500 litros,,,,,,verificar,True
+clubman,mini,Clubman,2024,Hatchback,138089.0,2.0L Turbo,107 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",9.7s,182 km/h,5,380 litros,,,,,,verificar,True
+vantage,aston-martin,Vantage,2024,Esportivo,5384041.0,4.0L V8 Twin Turbo,810 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",3.2s,343 km/h,2,280 litros,,,,,,verificar,True
+db11,aston-martin,DB11,2024,Esportivo,6060449.0,6.5L V12,875 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.0s,324 km/h,2,150 litros,,,,,,verificar,True
+dbx,aston-martin,DBX,2024,SUV,3789486.0,3.0L V6 Turbo,691 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",3.3s,342 km/h,5,550 litros,,,,,,verificar,True
+dbs,aston-martin,DBS Superleggera,2024,Superesportivo,5481900.0,6.5L V12,639 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.7s,338 km/h,2,150 litros,,,,,,verificar,True
+s60,volvo,S60,2024,Sedan,429543.0,2.0L Turbo,216 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.2s,238 km/h,5,520 litros,,,,,,verificar,True
+s90,volvo,S90,2024,Sedan,313946.0,2.0L Turbo,258 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",7.1s,238 km/h,5,520 litros,,,,,,verificar,True
+xc40,volvo,XC40,2024,SUV,442311.0,2.0L Turbo,229 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",6.9s,233 km/h,5,500 litros,,,,,,verificar,True
+xc60,volvo,XC60,2024,SUV,530941.0,3.0L V6 Turbo,259 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",5.7s,257 km/h,5,550 litros,,,,,,verificar,True
+xc90,volvo,XC90,2024,SUV,470401.0,3.0L V6 Turbo,269 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",7.3s,250 km/h,5,550 litros,,,,,,verificar,True
+c40,volvo,C40 Recharge,2024,SUV Elétrico,549947.0,Motor Elétrico,269 cv,33 kgfm,Automática,Elétrico,"6,3 km/kWh",5.5s,254 km/h,5,419 litros,,,,,,verificar,True
+dolphin,byd,Dolphin,2024,Hatchback Elétrico,142635.0,Motor Elétrico,135 cv,31 kgfm,Automática,Elétrico,"6,8 km/kWh",10.2s,197 km/h,5,345 litros,,,,,,verificar,True
+dolphin-mini,byd,Dolphin Mini,2024,Hatchback Elétrico,121637.0,Motor Elétrico,131 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",9.6s,197 km/h,5,300 litros,,,,,,verificar,True
+seagull,byd,Seagull,2024,Hatchback Elétrico,118855.0,Motor Elétrico,132 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",11.2s,191 km/h,5,300 litros,,,,,,verificar,True
+yuan-plus,byd,Yuan Plus,2024,SUV Elétrico,172975.0,Motor Elétrico,142 cv,31 kgfm,Automática,Elétrico,"6,5 km/kWh",9.2s,190 km/h,5,440 litros,,,,,,verificar,True
+atto-3,byd,Atto 3,2024,SUV Elétrico,176305.0,Motor Elétrico,179 cv,31 kgfm,Automática,Elétrico,"6,5 km/kWh",10.1s,198 km/h,5,440 litros,,,,,,verificar,True
+song-plus,byd,Song Plus,2024,SUV Elétrico,204436.0,Motor Elétrico,160 cv,31 kgfm,Automática,Elétrico,"6,4 km/kWh",9.6s,197 km/h,5,505 litros,,,,,,verificar,True
+song-pro,byd,Song Pro,2024,SUV,210036.0,1.5L Turbo,177 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.1s,198 km/h,5,420 litros,,,,,,verificar,True
+han,byd,Han,2024,Sedan Elétrico,137374.0,Motor Elétrico,106 cv,71 kgfm,Automática,Elétrico,"5,8 km/kWh",11.1s,199 km/h,5,410 litros,,,,,,verificar,True
+seal,byd,Seal,2024,Sedan Elétrico,157560.0,Motor Elétrico,116 cv,36 kgfm,Automática,Elétrico,"6,2 km/kWh",9.8s,199 km/h,5,402 litros,,,,,,verificar,True
+seal-u,byd,Seal U,2024,SUV Elétrico,197283.0,Motor Elétrico,178 cv,45 kgfm,Automática,Elétrico,"6,1 km/kWh",8.9s,195 km/h,5,552 litros,,,,,,verificar,True
+tang,byd,Tang,2024,SUV Elétrico,158032.0,Motor Elétrico,174 cv,71 kgfm,Automática,Elétrico,"5,6 km/kWh",9.6s,208 km/h,7,192 litros,,,,,,verificar,True
+tang-dmi,byd,Tang DMi,2024,SUV Híbrido,216260.0,2.0L Híbrido,164 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",9.2s,208 km/h,5,450 litros,,,,,,verificar,True
+qin-plus,byd,Qin Plus,2024,Sedan Elétrico,111765.0,Motor Elétrico,108 cv,31 kgfm,Automática,Elétrico,"7,1 km/kWh",11.3s,188 km/h,5,450 litros,,,,,,verificar,True
+destroyer-05,byd,Destroyer 05,2024,Sedan Híbrido,138332.0,1.5L Híbrido,116 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",9.8s,193 km/h,5,400 litros,,,,,,verificar,True
+yangwang-u8,byd,Yangwang U8,2024,SUV Elétrico,188536.0,Motor Elétrico Dual,170 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.9s,197 km/h,5,500 litros,,,,,,verificar,True
+yangwang-u9,byd,Yangwang U9,2024,Superesportivo Elétrico,412496.0,Motor Elétrico Dual,481 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",4.2s,252 km/h,5,500 litros,,,,,,verificar,True
+emgrand,geely,Emgrand,2024,Sedan,115852.0,1.6L 4 cilindros,103 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.9s,193 km/h,5,480 litros,,,,,,verificar,True
+emgrand-x7,geely,Emgrand X7,2024,SUV,157420.0,1.3L Turbo,170 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.2s,201 km/h,5,400 litros,,,,,,verificar,True
+coolray,geely,Coolray,2024,SUV,180972.0,1.5L Turbo,160 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.0s,193 km/h,5,420 litros,,,,,,verificar,True
+azkarra,geely,Azkarra,2024,SUV,453940.0,1.5L Turbo,394 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",4.1s,279 km/h,5,420 litros,,,,,,verificar,True
+okavango,geely,Okavango,2024,SUV,159489.0,1.5L Turbo,160 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.5s,203 km/h,5,420 litros,,,,,,verificar,True
+tugella,geely,Tugella,2024,SUV,194094.0,1.5L Turbo,143 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.2s,203 km/h,5,420 litros,,,,,,verificar,True
+geely-atlas,geely,Atlas,2024,SUV,226550.0,1.5L Turbo,169 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.3s,195 km/h,5,420 litros,,,,,,verificar,True
+atlas-pro,geely,Atlas Pro,2024,SUV,187223.0,1.5L Turbo,159 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,202 km/h,5,420 litros,,,,,,verificar,True
+monjaro,geely,Monjaro,2024,SUV,195318.0,1.5L Turbo,176 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,204 km/h,5,420 litros,,,,,,verificar,True
+geometry-a,geely,Geometry A,2024,Sedan Elétrico,114056.0,Motor Elétrico,124 cv,31 kgfm,Automática,Elétrico,"6,3 km/kWh",11.4s,185 km/h,5,400 litros,,,,,,verificar,True
+geometry-c,geely,Geometry C,2024,SUV Elétrico,214906.0,Motor Elétrico,164 cv,31 kgfm,Automática,Elétrico,"6,0 km/kWh",10.2s,198 km/h,5,453 litros,,,,,,verificar,True
+fabia,skoda,Fabia,2024,Hatchback,110564.0,1.5L 4 cilindros,131 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.6s,180 km/h,5,330 litros,,,,,,verificar,True
+scala,skoda,Scala,2024,Hatchback,101104.0,1.5L 4 cilindros,114 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",9.8s,194 km/h,5,330 litros,,,,,,verificar,True
+octavia,skoda,Octavia,2024,Sedan,134936.0,1.6L 4 cilindros,114 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.5s,191 km/h,5,480 litros,,,,,,verificar,True
+karoq,skoda,Karoq,2024,SUV,153553.0,1.5L Turbo,142 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.4s,191 km/h,5,420 litros,,,,,,verificar,True
+kodiaq,skoda,Kodiaq,2024,SUV,141554.0,1.5L Turbo,161 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.3s,208 km/h,5,420 litros,,,,,,verificar,True
+enyaq,skoda,Enyaq iV,2024,SUV Elétrico,173377.0,Motor Elétrico,158 cv,31 kgfm,Automática,Elétrico,"6,2 km/kWh",8.9s,196 km/h,5,585 litros,,,,,,verificar,True
+nano,tata,Nano,2024,Hatchback,111932.0,1.0L 3 cilindros,127 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.9s,184 km/h,5,285 litros,,,,,,verificar,True
+tiago,tata,Tiago,2024,Hatchback,104541.0,1.0L 3 cilindros,116 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",9.8s,194 km/h,5,285 litros,,,,,,verificar,True
+altroz,tata,Altroz,2024,Hatchback,479069.0,1.0L 3 cilindros,424 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",4.4s,287 km/h,5,285 litros,,,,,,verificar,True
+tigor,tata,Tigor,2024,Sedan,155461.0,1.5L 4 cilindros,113 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",10.4s,183 km/h,5,470 litros,,,,,,verificar,True
+punch,tata,Punch,2024,SUV,191726.0,1.3L Turbo,174 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.4s,198 km/h,5,400 litros,,,,,,verificar,True
+nexon,tata,Nexon,2024,SUV,142728.0,1.3L Turbo,154 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.0s,200 km/h,5,400 litros,,,,,,verificar,True
+nexon-ev,tata,Nexon EV,2024,SUV Elétrico,218717.0,Motor Elétrico,176 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",10.4s,202 km/h,5,300 litros,,,,,,verificar,True
+harrier,tata,Harrier,2024,SUV,183922.0,1.3L Turbo,143 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,201 km/h,5,400 litros,,,,,,verificar,True
+safari,tata,Safari,2024,SUV,231668.0,1.5L Turbo,135 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,209 km/h,5,420 litros,,,,,,verificar,True
+xuv300,mahindra,XUV300,2024,SUV,149478.0,1.3L Turbo,158 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.6s,198 km/h,5,400 litros,,,,,,verificar,True
+xuv400,mahindra,XUV400 EV,2024,SUV Elétrico,224702.0,Motor Elétrico,170 cv,31 kgfm,Automática,Elétrico,"6,2 km/kWh",8.9s,205 km/h,5,378 litros,,,,,,verificar,True
+xuv500,mahindra,XUV500,2024,SUV,171123.0,1.3L Turbo,162 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.2s,203 km/h,5,400 litros,,,,,,verificar,True
+xuv700,mahindra,XUV700,2024,SUV,154115.0,1.5L Turbo,173 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.1s,201 km/h,5,420 litros,,,,,,verificar,True
+scorpio,mahindra,Scorpio,2024,SUV,198160.0,1.3L Turbo,158 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.7s,193 km/h,5,400 litros,,,,,,verificar,True
+scorpio-n,mahindra,Scorpio-N,2024,SUV,160782.0,1.5L Turbo,176 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,197 km/h,5,420 litros,,,,,,verificar,True
+thar,mahindra,Thar,2024,SUV,209868.0,1.3L Turbo,148 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.4s,206 km/h,5,400 litros,,,,,,verificar,True
+bolero,mahindra,Bolero,2024,SUV,219026.0,1.3L Turbo,171 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.7s,190 km/h,5,400 litros,,,,,,verificar,True
+ibiza,seat,Ibiza,2024,Hatchback,471600.0,1.0L Turbo,409 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",4.4s,263 km/h,5,300 litros,,,,,,verificar,True
+leon,seat,Leon,2024,Hatchback,106025.0,1.5L 4 cilindros,117 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",9.7s,182 km/h,5,330 litros,,,,,,verificar,True
+arona,seat,Arona,2024,SUV,167068.0,1.3L Turbo,169 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.1s,190 km/h,5,400 litros,,,,,,verificar,True
+ateca,seat,Ateca,2024,SUV,160249.0,1.5L Turbo,136 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,200 km/h,5,420 litros,,,,,,verificar,True
+tarraco,seat,Tarraco,2024,SUV,175152.0,1.5L Turbo,153 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.2s,199 km/h,5,420 litros,,,,,,verificar,True
+cupra-born,cupra,Born,2024,Hatchback Elétrico,100994.0,Motor Elétrico,115 cv,31 kgfm,Automática,Elétrico,"6,2 km/kWh",10.4s,195 km/h,5,385 litros,,,,,,verificar,True
+cupra-formentor,cupra,Formentor,2024,SUV,152954.0,2.0L Turbo,176 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.0s,193 km/h,5,500 litros,,,,,,verificar,True
+cupra-ateca,cupra,Ateca,2024,SUV,155135.0,2.0L Turbo,131 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.5s,193 km/h,5,500 litros,,,,,,verificar,True
+cupra-leon,cupra,Leon,2024,Hatchback,108729.0,2.0L Turbo,132 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",9.6s,188 km/h,5,380 litros,,,,,,verificar,True
+dacia-sandero,dacia,Sandero,2024,Hatchback,81534.0,1.0L 3 cilindros,105 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",11.5s,171 km/h,5,285 litros,,,,,,verificar,True
+dacia-logan,dacia,Logan,2024,Sedan,136925.0,1.5L 4 cilindros,136 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",11.0s,195 km/h,5,470 litros,,,,,,verificar,True
+dacia-duster,dacia,Duster,2024,SUV,221868.0,1.3L Turbo,166 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.5s,200 km/h,5,400 litros,,,,,,verificar,True
+spring,dacia,Spring,2024,Hatchback Elétrico,114433.0,Motor Elétrico,117 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",10.9s,190 km/h,5,300 litros,,,,,,verificar,True
+jogger,dacia,Jogger,2024,SUV,197562.0,1.3L Turbo,174 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.4s,190 km/h,5,400 litros,,,,,,verificar,True
+persona,proton,Persona,2024,Sedan,119571.0,1.5L 4 cilindros,123 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",10.4s,193 km/h,5,470 litros,,,,,,verificar,True
+saga,proton,Saga,2024,Sedan,109880.0,1.5L 4 cilindros,110 cv,"14,5 kgfm",Manual 5 marchas,Flex,"12,5 km/l",10.5s,184 km/h,5,470 litros,,,,,,verificar,True
+iriz,proton,Iriz,2024,Hatchback,404107.0,1.0L Turbo,427 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",4.8s,272 km/h,5,300 litros,,,,,,verificar,True
+x50,proton,X50,2024,SUV,194557.0,1.3L Turbo,143 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.0s,191 km/h,5,400 litros,,,,,,verificar,True
+x70,proton,X70,2024,SUV,146498.0,1.3L Turbo,138 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.5s,207 km/h,5,400 litros,,,,,,verificar,True
+commodore,holden,Commodore,2024,Sedan,113366.0,2.0L 4 cilindros,104 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",9.6s,188 km/h,5,500 litros,,,,,,verificar,True
+holden-colorado,holden,Colorado,2024,Pickup,269050.0,2.8L Turbo Diesel,224 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.5s,188 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+holden-trailblazer,holden,Trailblazer,2024,SUV,457301.0,2.0L Turbo,416 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",4.6s,279 km/h,5,500 litros,,,,,,verificar,True
+corsair,lincoln,Corsair,2024,SUV,179955.0,2.0L Turbo,148 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.8s,191 km/h,5,500 litros,,,,,,verificar,True
+nautilus,lincoln,Nautilus,2024,SUV,216743.0,3.0L V6 Turbo,145 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.0s,193 km/h,5,550 litros,,,,,,verificar,True
+aviator,lincoln,Aviator,2024,SUV,162927.0,3.0L V6 Turbo,179 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.9s,196 km/h,5,550 litros,,,,,,verificar,True
+navigator,lincoln,Navigator,2024,SUV,196305.0,3.0L V6 Turbo,130 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",8.9s,202 km/h,5,550 litros,,,,,,verificar,True
+continental,lincoln,Continental,2024,Sedan,115331.0,2.0L Turbo,129 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.9s,198 km/h,5,520 litros,,,,,,verificar,True
+encore,buick,Encore,2024,SUV,150947.0,2.0L Turbo,158 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.3s,201 km/h,5,500 litros,,,,,,verificar,True
+encore-gx,buick,Encore GX,2024,SUV,165716.0,2.0L Turbo,131 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",10.3s,196 km/h,5,500 litros,,,,,,verificar,True
+envision,buick,Envision,2024,SUV,172793.0,2.0L Turbo,172 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.6s,208 km/h,5,500 litros,,,,,,verificar,True
+enclave,buick,Enclave,2024,SUV,145717.0,3.0L V6 Turbo,178 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.8s,195 km/h,5,550 litros,,,,,,verificar,True
+lacrosse,buick,LaCrosse,2024,Sedan,144529.0,2.0L Turbo,128 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.0s,181 km/h,5,520 litros,,,,,,verificar,True
+1500,ram,1500,2024,Pickup,315552.0,2.8L Turbo Diesel,225 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.7s,184 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+1500-trx,ram,1500 TRX,2024,Pickup,299980.0,2.8L Turbo Diesel,224 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,189 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+2500,ram,2500,2024,Pickup,311465.0,2.8L Turbo Diesel,201 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.3s,187 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+3500,ram,3500,2024,Pickup,337509.0,2.8L Turbo Diesel,222 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,197 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+promaster,ram,ProMaster,2024,Van,280000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+promaster-city,ram,ProMaster City,2024,Van,220000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+300,chrysler,300,2024,Sedan,106830.0,2.0L Turbo,131 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",9.6s,192 km/h,5,520 litros,,,,,,verificar,True
+pacifica,chrysler,Pacifica,2024,Minivan,320000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+pacifica-hybrid,chrysler,Pacifica Hybrid,2024,Minivan Híbrido,380000.0,2.0L Híbrido,180 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",8s,190 km/h,5,450 litros,,,,,,verificar,True
+voyager,chrysler,Voyager,2024,Minivan,280000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+ilx,acura,ILX,2024,Sedan,120480.0,2.0L 4 cilindros,118 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.3s,189 km/h,5,500 litros,,,,,,verificar,True
+integra,acura,Integra,2024,Sedan,110927.0,2.0L Turbo,121 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",11.4s,184 km/h,5,520 litros,,,,,,verificar,True
+tlx,acura,TLX,2024,Sedan,133768.0,2.0L Turbo,112 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",10.3s,183 km/h,5,520 litros,,,,,,verificar,True
+tlx-type-s,acura,TLX Type S,2024,Esportivo,453205.0,3.0L Turbo 6 cilindros,374 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.1s,272 km/h,4,380 litros,,,,,,verificar,True
+rdx,acura,RDX,2024,SUV,169792.0,2.0L Turbo,138 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.5s,195 km/h,5,500 litros,,,,,,verificar,True
+mdx,acura,MDX,2024,SUV,184978.0,3.0L V6 Turbo,169 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.2s,195 km/h,5,550 litros,,,,,,verificar,True
+mdx-type-s,acura,MDX Type S,2024,SUV,141624.0,3.0L V6 Turbo,130 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.7s,207 km/h,5,550 litros,,,,,,verificar,True
+nsx,acura,NSX,2024,Superesportivo,395324.0,4.0L V8 Twin Turbo,401 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",4.1s,285 km/h,2,280 litros,,,,,,verificar,True
+zdx,acura,ZDX,2024,SUV Elétrico,494722.0,Motor Elétrico Dual,354 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",5.1s,285 km/h,5,500 litros,,,,,,verificar,True
+q50,infiniti,Q50,2024,Sedan,142080.0,2.0L Turbo,115 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",11.0s,187 km/h,5,520 litros,,,,,,verificar,True
+q60,infiniti,Q60,2024,Esportivo,412786.0,3.0L Turbo 6 cilindros,417 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",5.4s,254 km/h,4,380 litros,,,,,,verificar,True
+qx50,infiniti,QX50,2024,SUV,170946.0,2.0L Turbo,149 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.0s,204 km/h,5,500 litros,,,,,,verificar,True
+qx55,infiniti,QX55,2024,SUV,207251.0,3.0L V6 Turbo,166 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",10.5s,203 km/h,5,550 litros,,,,,,verificar,True
+qx60,infiniti,QX60,2024,SUV,184286.0,3.0L V6 Turbo,155 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.0s,201 km/h,5,550 litros,,,,,,verificar,True
+qx80,infiniti,QX80,2024,SUV,200230.0,3.0L V6 Turbo,147 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",9.7s,194 km/h,5,550 litros,,,,,,verificar,True
+r1t,rivian,R1T,2024,Pickup Elétrico,280796.0,Motor Elétrico Dual,217 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.4s,188 km/h,5,500 litros,,,,,,verificar,True
+r1s,rivian,R1S,2024,SUV Elétrico,171710.0,Motor Elétrico Dual,133 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.2s,202 km/h,5,500 litros,,,,,,verificar,True
+air-pure,lucid,Air Pure,2024,Sedan Elétrico,106178.0,Motor Elétrico Dual,104 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",11.0s,188 km/h,5,500 litros,,,,,,verificar,True
+air-touring,lucid,Air Touring,2024,Sedan Elétrico,149045.0,Motor Elétrico Dual,130 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",11.2s,185 km/h,5,500 litros,,,,,,verificar,True
+air-grand-touring,lucid,Air Grand Touring,2024,Sedan Elétrico,154739.0,Motor Elétrico Dual,135 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",10.2s,197 km/h,5,500 litros,,,,,,verificar,True
+air-sapphire,lucid,Air Sapphire,2024,Sedan Elétrico,104327.0,Motor Elétrico Dual,130 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",10.5s,183 km/h,5,500 litros,,,,,,verificar,True
+gravity,lucid,Gravity,2024,SUV Elétrico,175590.0,Motor Elétrico Dual,173 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",10.3s,199 km/h,5,500 litros,,,,,,verificar,True
+continental-gt,bentley,Continental GT,2024,Esportivo,4616600.0,6.5L V12,566 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",4.5s,256 km/h,2,150 litros,,,,,,verificar,True
+continental-gtc,bentley,Continental GTC,2024,Esportivo,4463800.0,6.5L V12,519 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",4.8s,279 km/h,2,150 litros,,,,,,verificar,True
+flying-spur,bentley,Flying Spur,2024,Sedan,4954594.0,2.0L Turbo,599 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",4.4s,261 km/h,5,520 litros,,,,,,verificar,True
+bentayga,bentley,Bentayga,2024,SUV,5538615.0,3.0L V6 Turbo,632 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",4.9s,254 km/h,5,550 litros,,,,,,verificar,True
+bentayga-ewb,bentley,Bentayga EWB,2024,SUV,5298494.0,3.0L V6 Turbo,557 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",4.5s,272 km/h,5,550 litros,,,,,,verificar,True
+phantom,rolls-royce,Phantom,2024,Sedan,5889652.0,2.0L Turbo,525 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",4.0s,277 km/h,5,520 litros,,,,,,verificar,True
+phantom-ewb,rolls-royce,Phantom EWB,2024,Sedan,4406299.0,2.0L Turbo,559 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",4.2s,251 km/h,5,520 litros,,,,,,verificar,True
+ghost,rolls-royce,Ghost,2024,Sedan,5236795.0,2.0L Turbo,502 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",4.3s,258 km/h,5,520 litros,,,,,,verificar,True
+ghost-ewb,rolls-royce,Ghost EWB,2024,Sedan,5160221.0,2.0L Turbo,584 cv,37 kgfm,Automática 8 marchas,Gasolina,"9,8 km/l",4.9s,265 km/h,5,520 litros,,,,,,verificar,True
+wraith,rolls-royce,Wraith,2024,Esportivo,5391691.0,6.5L V12,605 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",4.3s,275 km/h,2,150 litros,,,,,,verificar,True
+dawn,rolls-royce,Dawn,2024,Esportivo,5629757.0,6.5L V12,510 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",4.3s,278 km/h,2,150 litros,,,,,,verificar,True
+cullinan,rolls-royce,Cullinan,2024,SUV,5785605.0,3.0L V6 Turbo,574 cv,45 kgfm,Automática 8 marchas,Gasolina,"8,0 km/l",4.5s,276 km/h,5,550 litros,,,,,,verificar,True
+spectre,rolls-royce,Spectre,2024,Esportivo Elétrico,5524494.0,Motor Elétrico Dual,579 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",4.8s,279 km/h,5,500 litros,,,,,,verificar,True
+gt,mclaren,GT,2024,Esportivo,4876934.0,6.5L V12,801 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.8s,322 km/h,2,150 litros,,,,,,verificar,True
+artura,mclaren,Artura,2024,Superesportivo Híbrido,3775399.0,2.0L Híbrido,668 cv,21 kgfm,CVT,Híbrido (Gasolina),"15,2 km/l",2.7s,348 km/h,5,450 litros,,,,,,verificar,True
+720s,mclaren,720S,2024,Superesportivo,3509422.0,6.5L V12,772 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.5s,347 km/h,2,150 litros,,,,,,verificar,True
+750s,mclaren,750S,2024,Superesportivo,4161916.0,6.5L V12,780 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.4s,346 km/h,2,150 litros,,,,,,verificar,True
+765lt,mclaren,765LT,2024,Superesportivo,4636608.0,6.5L V12,709 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.5s,321 km/h,2,150 litros,,,,,,verificar,True
+speedtail,mclaren,Speedtail,2024,Hyper Esportivo,4688136.0,6.5L V12,873 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.5s,342 km/h,2,150 litros,,,,,,verificar,True
+elise,lotus,Elise,2024,Esportivo,451562.0,3.0L Turbo 6 cilindros,416 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.6s,279 km/h,4,380 litros,,,,,,verificar,True
+exige,lotus,Exige,2024,Esportivo,492526.0,3.0L Turbo 6 cilindros,384 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.6s,253 km/h,4,380 litros,,,,,,verificar,True
+evora,lotus,Evora,2024,Esportivo,377384.0,4.0L V8 Twin Turbo,374 cv,80 kgfm,Automática 8 marchas,Gasolina,"6,0 km/l",5.3s,286 km/h,2,280 litros,,,,,,verificar,True
+emira,lotus,Emira,2024,Esportivo,493156.0,3.0L Turbo 6 cilindros,489 cv,55 kgfm,Automática 8 marchas,Gasolina,"7,5 km/l",4.8s,255 km/h,4,380 litros,,,,,,verificar,True
+evija,lotus,Evija,2024,Hyper Esportivo Elétrico,489091.0,Motor Elétrico Dual,412 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",5.0s,275 km/h,5,500 litros,,,,,,verificar,True
+eletre,lotus,Eletre,2024,SUV Elétrico,204266.0,Motor Elétrico Dual,171 cv,65 kgfm,Automática,Elétrico,"4,8 km/kWh",9.9s,201 km/h,5,500 litros,,,,,,verificar,True
+tiggo-2,chery,Tiggo 2,2024,SUV,207142.0,1.3L Turbo,138 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.9s,190 km/h,5,400 litros,,,,,,verificar,True
+tiggo-3x,chery,Tiggo 3X,2024,SUV,225845.0,1.3L Turbo,179 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.9s,191 km/h,5,400 litros,,,,,,verificar,True
+tiggo-5x,chery,Tiggo 5X,2024,SUV,143628.0,1.3L Turbo,147 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,204 km/h,5,400 litros,,,,,,verificar,True
+tiggo-7,chery,Tiggo 7,2024,SUV,175613.0,1.5L Turbo,152 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.4s,194 km/h,5,420 litros,,,,,,verificar,True
+tiggo-7-pro,chery,Tiggo 7 Pro,2024,SUV,238565.0,1.5L Turbo,165 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,207 km/h,5,420 litros,,,,,,verificar,True
+tiggo-8,chery,Tiggo 8,2024,SUV,201653.0,1.5L Turbo,154 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,197 km/h,5,420 litros,,,,,,verificar,True
+tiggo-8-pro,chery,Tiggo 8 Pro,2024,SUV,238170.0,1.5L Turbo,148 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.6s,209 km/h,5,420 litros,,,,,,verificar,True
+tiggo-8-max,chery,Tiggo 8 Max,2024,SUV,158791.0,2.0L Turbo,161 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.5s,190 km/h,5,500 litros,,,,,,verificar,True
+arrizo-5,chery,Arrizo 5,2024,Sedan,354396.0,1.6L 4 cilindros,471 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",4.6s,284 km/h,5,480 litros,,,,,,verificar,True
+arrizo-6,chery,Arrizo 6,2024,Sedan,437580.0,1.6L 4 cilindros,479 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",5.1s,252 km/h,5,480 litros,,,,,,verificar,True
+arrizo-6-pro,chery,Arrizo 6 Pro,2024,Sedan,481139.0,1.6L 4 cilindros,390 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",5.2s,289 km/h,5,480 litros,,,,,,verificar,True
+haval-h6,haval,H6,2024,SUV,202050.0,1.5L Turbo,163 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,195 km/h,5,420 litros,,,,,,verificar,True
+haval-h6-gt,haval,H6 GT,2024,SUV,230643.0,1.5L Turbo,161 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.0s,202 km/h,5,420 litros,,,,,,verificar,True
+haval-jolion,haval,Jolion,2024,SUV,155863.0,1.5L Turbo,151 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.6s,194 km/h,5,420 litros,,,,,,verificar,True
+haval-jolion-hybrid,haval,Jolion Hybrid,2024,SUV Híbrido,172560.0,1.5L Híbrido,152 cv,"14,5 kgfm",CVT,Híbrido (Gasolina),"16,5 km/l",9.6s,193 km/h,5,400 litros,,,,,,verificar,True
+haval-m6,haval,M6,2024,SUV,236450.0,1.5L Turbo,160 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.2s,204 km/h,5,420 litros,,,,,,verificar,True
+haval-dargo,haval,Dargo,2024,SUV,200875.0,1.5L Turbo,150 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.5s,192 km/h,5,420 litros,,,,,,verificar,True
+gwm-poer,gwm,Poer,2024,Pickup,291033.0,2.8L Turbo Diesel,203 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",10.1s,196 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+gwm-cannon,gwm,Cannon,2024,Pickup,312933.0,2.8L Turbo Diesel,220 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.3s,184 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+mg3,mg,MG3,2024,Hatchback,108723.0,1.0L Turbo,120 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.5s,199 km/h,5,300 litros,,,,,,verificar,True
+mg5,mg,MG5,2024,Sedan,121751.0,1.6L 4 cilindros,115 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",11.4s,197 km/h,5,480 litros,,,,,,verificar,True
+mg-zs,mg,ZS,2024,SUV,356667.0,1.3L Turbo,486 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",5.4s,254 km/h,5,400 litros,,,,,,verificar,True
+mg-hs,mg,HS,2024,SUV,191503.0,1.5L Turbo,135 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.3s,196 km/h,5,420 litros,,,,,,verificar,True
+mg-rx5,mg,RX5,2024,SUV,167981.0,1.5L Turbo,131 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.1s,209 km/h,5,420 litros,,,,,,verificar,True
+mg-one,mg,ONE,2024,SUV,214681.0,1.5L Turbo,151 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.1s,191 km/h,5,420 litros,,,,,,verificar,True
+mg4-ev,mg,MG4 EV,2024,Hatchback Elétrico,104707.0,Motor Elétrico,104 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.4s,190 km/h,5,350 litros,,,,,,verificar,True
+mg-zs-ev,mg,ZS EV,2024,SUV Elétrico,463662.0,Motor Elétrico,405 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",5.2s,270 km/h,5,350 litros,,,,,,verificar,True
+mg-marvel-r,mg,Marvel R,2024,SUV Elétrico,158716.0,Motor Elétrico,177 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",9.4s,199 km/h,5,350 litros,,,,,,verificar,True
+mg-cyberster,mg,Cyberster,2024,Esportivo Elétrico,390698.0,Motor Elétrico,415 cv,75 kgfm,Automática,Elétrico,"5,8 km/kWh",4.8s,269 km/h,2,249 litros,,,,,,verificar,True
+jac-e-js1,jac,E-JS1,2024,SUV Elétrico,141410.0,Motor Elétrico,157 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",9.9s,196 km/h,5,300 litros,,,,,,verificar,True
+jac-e-js4,jac,E-JS4,2024,SUV Elétrico,192152.0,Motor Elétrico,154 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",9.8s,200 km/h,5,350 litros,,,,,,verificar,True
+jac-t40,jac,T40,2024,SUV,236472.0,1.3L Turbo,134 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.9s,190 km/h,5,400 litros,,,,,,verificar,True
+jac-t50,jac,T50,2024,SUV,158685.0,1.3L Turbo,167 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,198 km/h,5,400 litros,,,,,,verificar,True
+jac-t60,jac,T60,2024,SUV,142570.0,1.5L Turbo,172 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.1s,207 km/h,5,420 litros,,,,,,verificar,True
+jac-t80,jac,T80,2024,SUV,234130.0,1.5L Turbo,162 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.6s,207 km/h,5,420 litros,,,,,,verificar,True
+jac-t8-pro,jac,T8 Pro,2024,Pickup,333043.0,2.8L Turbo Diesel,190 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.7s,188 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+jetour-x50,jetour,X50,2024,SUV,159773.0,1.3L Turbo,173 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.2s,200 km/h,5,400 litros,,,,,,verificar,True
+jetour-x70,jetour,X70,2024,SUV,196504.0,1.5L Turbo,161 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.5s,201 km/h,5,420 litros,,,,,,verificar,True
+jetour-x70-plus,jetour,X70 Plus,2024,SUV,205576.0,1.5L Turbo,176 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,197 km/h,5,420 litros,,,,,,verificar,True
+jetour-x90,jetour,X90,2024,SUV,202690.0,1.5L Turbo,156 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,206 km/h,5,420 litros,,,,,,verificar,True
+jetour-x90-plus,jetour,X90 Plus,2024,SUV,172748.0,1.5L Turbo,145 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,199 km/h,5,420 litros,,,,,,verificar,True
+jetour-dashing,jetour,Dashing,2024,SUV,187542.0,1.5L Turbo,150 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,203 km/h,5,420 litros,,,,,,verificar,True
+dfsk-glory-580,dfsk,Glory 580,2024,SUV,169516.0,1.3L Turbo,141 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.2s,193 km/h,5,400 litros,,,,,,verificar,True
+dfsk-glory-580-pro,dfsk,Glory 580 Pro,2024,SUV,145923.0,1.5L Turbo,149 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.7s,199 km/h,5,420 litros,,,,,,verificar,True
+dfsk-glory-500,dfsk,Glory 500,2024,SUV,186039.0,1.3L Turbo,159 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.7s,203 km/h,5,400 litros,,,,,,verificar,True
+dfsk-fengon-5,dfsk,Fengon 5,2024,SUV,213928.0,1.3L Turbo,169 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.4s,208 km/h,5,400 litros,,,,,,verificar,True
+dfsk-fengon-7,dfsk,Fengon 7,2024,SUV,192755.0,1.5L Turbo,178 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.2s,199 km/h,5,420 litros,,,,,,verificar,True
+wuling-mini-ev,wuling,Mini EV,2024,Hatchback Elétrico,149918.0,Motor Elétrico,120 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",10.6s,182 km/h,5,300 litros,,,,,,verificar,True
+wuling-hongguang,wuling,Hongguang,2024,Minivan,75000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+wuling-almaz,wuling,Almaz,2024,SUV,431856.0,1.3L Turbo,494 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",4.1s,250 km/h,5,400 litros,,,,,,verificar,True
+wuling-binguo,wuling,Binguo,2024,Hatchback Elétrico,151625.0,Motor Elétrico,103 cv,22 kgfm,Automática,Elétrico,"7,0 km/kWh",10.3s,189 km/h,5,300 litros,,,,,,verificar,True
+faw-bestune-t77,faw,Bestune T77,2024,SUV,177545.0,1.3L Turbo,140 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",8.7s,195 km/h,5,400 litros,,,,,,verificar,True
+faw-bestune-t99,faw,Bestune T99,2024,SUV,201511.0,1.5L Turbo,153 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.3s,192 km/h,5,420 litros,,,,,,verificar,True
+faw-bestune-b70,faw,Bestune B70,2024,Sedan,105869.0,1.6L 4 cilindros,112 cv,"16,0 kgfm",Automática 6 marchas,Flex,"11,8 km/l",10.4s,191 km/h,5,480 litros,,,,,,verificar,True
+ora-good-cat,ora,Good Cat,2024,Hatchback Elétrico,114457.0,Motor Elétrico,135 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.8s,181 km/h,5,350 litros,,,,,,verificar,True
+ora-funky-cat,ora,Funky Cat,2024,Hatchback Elétrico,124630.0,Motor Elétrico,109 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.5s,197 km/h,5,350 litros,,,,,,verificar,True
+ora-ballet-cat,ora,Ballet Cat,2024,Sedan Elétrico,110230.0,Motor Elétrico,113 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.8s,186 km/h,5,350 litros,,,,,,verificar,True
+ora-lightning-cat,ora,Lightning Cat,2024,Sedan Elétrico,128906.0,Motor Elétrico,126 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.6s,189 km/h,5,350 litros,,,,,,verificar,True
+lynk-01,lynk-co,01,2024,SUV,212886.0,1.5L Turbo,139 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.3s,197 km/h,5,420 litros,,,,,,verificar,True
+lynk-02,lynk-co,02,2024,SUV,145892.0,1.5L Turbo,144 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.8s,200 km/h,5,420 litros,,,,,,verificar,True
+lynk-03,lynk-co,03,2024,Sedan,140923.0,2.0L 4 cilindros,110 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.8s,184 km/h,5,500 litros,,,,,,verificar,True
+lynk-05,lynk-co,05,2024,SUV,190370.0,2.0L Turbo,151 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.3s,190 km/h,5,500 litros,,,,,,verificar,True
+lynk-09,lynk-co,09,2024,SUV,186090.0,2.0L Turbo,179 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.1s,206 km/h,5,500 litros,,,,,,verificar,True
+isuzu-d-max,isuzu,D-Max,2024,Pickup,281862.0,2.8L Turbo Diesel,210 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.8s,181 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+isuzu-mu-x,isuzu,MU-X,2024,SUV,206262.0,2.0L Turbo,159 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",10.3s,204 km/h,5,500 litros,,,,,,verificar,True
+isuzu-trooper,isuzu,Trooper,2024,SUV,218144.0,2.0L Turbo,132 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.8s,191 km/h,5,500 litros,,,,,,verificar,True
+daihatsu-mira,daihatsu,Mira,2024,Hatchback,128971.0,1.0L 3 cilindros,112 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.1s,187 km/h,5,285 litros,,,,,,verificar,True
+daihatsu-move,daihatsu,Move,2024,Hatchback,111092.0,1.0L 3 cilindros,135 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.9s,181 km/h,5,285 litros,,,,,,verificar,True
+daihatsu-tanto,daihatsu,Tanto,2024,Hatchback,132976.0,1.0L 3 cilindros,113 cv,"10,2 kgfm",Manual 5 marchas,Flex,"14,5 km/l",10.4s,187 km/h,5,285 litros,,,,,,verificar,True
+daihatsu-rocky,daihatsu,Rocky,2024,SUV,174326.0,1.3L Turbo,131 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.8s,201 km/h,5,400 litros,,,,,,verificar,True
+daihatsu-terios,daihatsu,Terios,2024,SUV,150976.0,1.3L Turbo,178 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",10.3s,206 km/h,5,400 litros,,,,,,verificar,True
+ssangyong-tivoli,ssangyong,Tivoli,2024,SUV,201075.0,1.3L Turbo,172 cv,"21,4 kgfm",Automática 6 marchas,Flex,"11,2 km/l",9.7s,207 km/h,5,400 litros,,,,,,verificar,True
+ssangyong-korando,ssangyong,Korando,2024,SUV,155972.0,1.5L Turbo,150 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",10.0s,192 km/h,5,420 litros,,,,,,verificar,True
+ssangyong-rexton,ssangyong,Rexton,2024,SUV,155676.0,1.5L Turbo,137 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.4s,205 km/h,5,420 litros,,,,,,verificar,True
+ssangyong-musso,ssangyong,Musso,2024,Pickup,276737.0,2.8L Turbo Diesel,201 cv,50 kgfm,Automática 6 marchas,Diesel,"9,5 km/l",9.4s,189 km/h,5,1.000 litros (caçamba),,,,,,verificar,True
+ssangyong-torres,ssangyong,Torres,2024,SUV,205977.0,1.5L Turbo,172 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",8.8s,190 km/h,5,420 litros,,,,,,verificar,True
+ds-3,ds,DS 3,2024,Hatchback,109232.0,1.5L 4 cilindros,127 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",9.7s,187 km/h,5,330 litros,,,,,,verificar,True
+ds-3-crossback,ds,DS 3 Crossback,2024,SUV,199416.0,1.5L Turbo,157 cv,"22,0 kgfm",CVT,Flex,"11,0 km/l",9.9s,209 km/h,5,420 litros,,,,,,verificar,True
+ds-4,ds,DS 4,2024,Hatchback,130154.0,2.0L Turbo,110 cv,"28,5 kgfm",Automática 8 marchas,Gasolina,"10,5 km/l",11.3s,199 km/h,5,380 litros,,,,,,verificar,True
+ds-7,ds,DS 7 Crossback,2024,SUV,203302.0,2.0L Turbo,148 cv,35 kgfm,Automática 8 marchas,Gasolina,"9,5 km/l",9.7s,192 km/h,5,500 litros,,,,,,verificar,True
+ds-9,ds,DS 9,2024,Sedan,137404.0,2.0L 4 cilindros,108 cv,"20,0 kgfm",Automática 6 marchas,Flex,"11,0 km/l",10.6s,190 km/h,5,500 litros,,,,,,verificar,True
+smart-fortwo,smart,ForTwo,2024,Hatchback,149576.0,1.5L 4 cilindros,123 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.7s,181 km/h,5,330 litros,,,,,,verificar,True
+smart-forfour,smart,ForFour,2024,Hatchback,150891.0,1.5L 4 cilindros,124 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",11.4s,198 km/h,5,330 litros,,,,,,verificar,True
+smart-eq-fortwo,smart,EQ ForTwo,2024,Hatchback Elétrico,140894.0,Motor Elétrico,121 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",10.3s,197 km/h,5,350 litros,,,,,,verificar,True
+smart-1,smart,#1,2024,SUV Elétrico,164464.0,Motor Elétrico,145 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",9.4s,207 km/h,5,350 litros,,,,,,verificar,True
+smart-3,smart,#3,2024,SUV Elétrico,197511.0,Motor Elétrico,153 cv,28 kgfm,Automática,Elétrico,"6,5 km/kWh",8.6s,209 km/h,5,350 litros,,,,,,verificar,True
+lancia-ypsilon,lancia,Ypsilon,2024,Hatchback,112383.0,1.0L Turbo,138 cv,"17,5 kgfm",Automática 6 marchas,Flex,"13,0 km/l",11.3s,182 km/h,5,300 litros,,,,,,verificar,True
+lancia-delta,lancia,Delta,2024,Hatchback,158418.0,1.5L 4 cilindros,123 cv,"16,0 kgfm",CVT,Flex,"12,5 km/l",10.3s,187 km/h,5,330 litros,,,,,,verificar,True
+pagani-huayra,pagani,Huayra,2024,Hyper Esportivo,5357066.0,6.5L V12,826 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.9s,339 km/h,2,150 litros,,,,,,verificar,True
+pagani-huayra-bc,pagani,Huayra BC,2024,Hyper Esportivo,4446201.0,6.5L V12,804 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.7s,342 km/h,2,150 litros,,,,,,verificar,True
+pagani-utopia,pagani,Utopia,2024,Hyper Esportivo,5687167.0,6.5L V12,711 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",3.4s,341 km/h,2,150 litros,,,,,,verificar,True
+pagani-zonda,pagani,Zonda,2024,Hyper Esportivo,5979725.0,6.5L V12,619 cv,90 kgfm,Automática 7 marchas,Gasolina,"4,5 km/l",2.9s,335 km/h,2,150 litros,,,,,,verificar,True
+iveco-daily,iveco,Daily,2024,Van,185000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+iveco-daily-4x4,iveco,Daily 4x4,2024,Van,225000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
+iveco-vertis,iveco,Vertis,2024,Van,165000.0,2.0L 4 cilindros,140 cv,"19,0 kgfm",Automática 6 marchas,Flex,"10,5 km/l",11s,175 km/h,7,850 litros,,,,,,verificar,True
